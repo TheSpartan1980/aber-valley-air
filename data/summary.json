@@ -1,22 +1,22 @@
 {
   "garden": {
-    "last_ts": 1796248870,
+    "last_ts": 1796252471,
     "max24": 0.0,
     "mean24": 0.0,
     "pm10": 0.0,
     "pm25": 0.0,
-    "temp": 7.0,
-    "wind_dir": 36.0,
-    "wind_sp": 4.8
+    "temp": 5.3,
+    "wind_dir": 23.0,
+    "wind_sp": 9.6
   },
   "roof": {
-    "last_ts": 1796248921,
+    "last_ts": 1796252472,
     "max24": 0.0,
     "mean24": 0.0,
     "pm10": 0.0,
     "pm25": 0.0,
-    "temp": 9.7,
-    "wind_dir": 36.0,
-    "wind_sp": 4.8
+    "temp": 8.3,
+    "wind_dir": null,
+    "wind_sp": null
   }
 }
