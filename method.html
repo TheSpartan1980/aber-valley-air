@@ -76,11 +76,11 @@ it finely.</p>
 
 <h3>Known limitations</h3>
 <ul>
-<li>The garden unit's BME280 humidity channel is faulty (railed at 0xFFFF) and is excluded; only the
-roof humidity is published.</li>
-<li>Gas and noise channels are recorded locally but not published — uncalibrated.</li>
-<li>The roof unit may read drier and catch plumes the garden unit misses.</li>
-<li>The archive before 2026-11-17 is five-minute snapshots only.</li>
+<li>Garden humi is excluded: BME280 humidity ADC railed at 0xFFFF for 15/15 samples while the identical configuration on enviroplus02 varied normally; 83 % of the year&#x27;s readings are pinned at &gt;=99.5 % and 21 % report &gt;=99 % RH at &gt;=18 C, which needs an 18 C dew point at this site.</li><li>Roof humi: Sun-exposed roof; likely reads drier than the garden. Usable for relative change, not as an absolute reference.</li><li>Roof oxi is excluded: Uncalibrated MICS6814; relative change only, never a concentration.</li><li>Roof red is excluded: Uncalibrated MICS6814; relative change only, never a concentration.</li><li>Roof nh3 is excluded: Uncalibrated MICS6814; relative change only, never a concentration.</li><li>Not published by data-quality.yml: oxi, red, nh3, high, mid, low, amp.</li><li>The archive before 2026-11-17 is five-minute snapshots only.</li>
+</ul>
+<h3>Siting changes</h3>
+<ul>
+<li>2026-11-17T17:30:00Z — Garden: Raised from near ground level to ~1.5 m, mounted on the fence. Same upside-down U enclosure, still open to the elements. Pre-move and post-move readings are not directly comparable; split trends and episodes at this timestamp. (humidity: still railed at 0xFFFF after the move)</li>
 </ul>
 
 <h3>Why this exists</h3>
