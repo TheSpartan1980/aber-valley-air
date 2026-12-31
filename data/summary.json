@@ -2,6 +2,7 @@
   "garden": {
     "daqi_category": "Low",
     "daqi_index": 1,
+    "last_age_seconds": 1737,
     "last_ts": "2026-12-31T12:01:09Z",
     "max24": 41.0,
     "mean24": 0.52,
@@ -16,9 +17,10 @@
   "roof": {
     "daqi_category": "Low",
     "daqi_index": 1,
+    "last_age_seconds": 1739,
     "last_ts": "2026-12-31T12:01:07Z",
     "max24": 53.0,
-    "mean24": 0.59,
+    "mean24": 0.6,
     "pm10": 0.0,
     "pm25": 0.0,
     "source": "minute",
@@ -28,5 +30,5 @@
     "wind_sp": 16.1
   },
   "stale_after_seconds": 1800,
-  "updated_at": "2026-12-31T12:21:56Z"
+  "updated_at": "2026-12-31T12:30:06Z"
 }
