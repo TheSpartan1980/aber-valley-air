@@ -42,13 +42,19 @@
 <h3>Downloads</h3>
 <ul>
 <li><a href="data/summary.json">summary.json</a> — build time, latest values, 24 h means, DAQI band and freshness per station</li>
-<li><a href="data/daily.csv">daily.csv</a> — daily mean, min, p05, p95, max, evening and baseline means, sample count</li>
+<li><a href="data/daily.csv">daily.csv</a> — full-history daily mean, min, p05, p95, max, evening and baseline means, sample count</li>
+<li><a href="data/hourly.csv">hourly.csv</a> — full-history hourly aggregates by station and source</li>
 <li><a href="data/episodes.csv">episodes.csv</a> — both-unit episodes with wind</li>
 <li><a href="data/recent.csv">recent.csv</a> — the last seven days of one-minute readings with wind</li>
 <li><a href="data/diurnal.json">diurnal.json</a> — hourly PM2.5 profile and 90-day date × hour heatmap</li>
 <li><a href="data/episodes_detail.json">episodes_detail.json</a> — paired series around each episode</li>
 <li><a href="data/paired.json">paired.json</a> — paired garden/roof values for the agreement view</li>
 </ul>
+<h3>Monthly archives</h3>
+<p class="muted">Full-resolution readings by UK local calendar month (gzipped CSV; UTC
+timestamps; one row per station, source, timestamp). The current and previous months are
+refreshed each build; older months are immutable.</p>
+<ul><li><a href="data/archive/2026-12.csv.gz">2026-12.csv.gz</a></li><li><a href="data/archive/2026-11.csv.gz">2026-11.csv.gz</a></li><li><a href="data/archive/2026-10.csv.gz">2026-10.csv.gz</a></li><li><a href="data/archive/2026-09.csv.gz">2026-09.csv.gz</a></li><li><a href="data/archive/2026-08.csv.gz">2026-08.csv.gz</a></li><li><a href="data/archive/2026-07.csv.gz">2026-07.csv.gz</a></li><li><a href="data/archive/2026-06.csv.gz">2026-06.csv.gz</a></li><li><a href="data/archive/2026-05.csv.gz">2026-05.csv.gz</a></li><li><a href="data/archive/2026-04.csv.gz">2026-04.csv.gz</a></li><li><a href="data/archive/2026-03.csv.gz">2026-03.csv.gz</a></li><li><a href="data/archive/2026-02.csv.gz">2026-02.csv.gz</a></li><li><a href="data/archive/2026-01.csv.gz">2026-01.csv.gz</a></li><li><a href="data/archive/2025-12.csv.gz">2025-12.csv.gz</a></li><li><a href="data/archive/2025-11.csv.gz">2025-11.csv.gz</a></li><li><a href="data/archive/2025-10.csv.gz">2025-10.csv.gz</a></li></ul>
 <h3>Field notes</h3>
 <ul>
 <li>All timestamps are ISO 8601 UTC with a trailing <code>Z</code>. Dates in <code>daily.csv</code>
@@ -57,10 +63,16 @@ morning baseline is 08:00–11:00 local time.</li>
 <li>Missing values are empty cells in CSV and <code>null</code> in JSON — never zero.</li>
 <li>Concentrations are µg/m³; <code>wind_dir</code> is the direction the wind comes from in degrees
 (circular mean), <code>wind_sp</code> is m/s and <code>temp</code> is °C.</li>
-<li><code>daily.csv</code> uses the five-minute series by UK local day:
+<li><code>daily.csv</code> uses the five-minute series by UK local day over the full record:
 <code>pm25_mean</code>, <code>pm25_min</code>, <code>pm25_p05</code>, <code>pm25_p95</code>,
 <code>pm25_max</code> and the evening/baseline means; <code>samples</code> is the count of five-minute
 readings that day.</li>
+<li><code>hourly.csv</code> has <code>station,source,hour</code> plus hourly means/max, wind and
+<code>samples</code>; <code>hour</code> is the UTC ISO start of the UK-local clock hour, and both
+the five-minute (full record) and minute (since 2026-11-17) sources are included with a
+<code>source</code> column. <code>humi_mean</code> is null for the garden unit.</li>
+<li>Monthly archive rows are <code>station,source,timestamp,pm25,pm10,temp,wind_dir,wind_sp</code>;
+timestamps are UTC ISO with <code>Z</code>; the filename month is UK local time.</li>
 <li><code>summary.json</code> reports <code>updated_at</code>, per-station <code>last_ts</code>,
 <code>stale</code> and <code>stale_after_seconds</code>, plus the 24 h mean/max, DAQI
 <code>daqi_index</code>/<code>daqi_category</code> and the series <code>source</code> used.</li>
@@ -73,7 +85,7 @@ readings that day.</li>
 <footer><div class="wrap">
 <p>Indicative monitoring from two low-cost Enviro+ sensors in Abertridwr. Not regulatory data.
 Data <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
-<p class="generated">Generated <time datetime="2026-12-31T14:07:19Z">2026-12-31 14:07 GMT</time> · <a href="https://github.com/TheSpartan1980/aber-valley-air/commits/main/data.html">Page history</a></p>
+<p class="generated">Generated <time datetime="2026-12-31T14:15:13Z">2026-12-31 14:15 GMT</time> · <a href="https://github.com/TheSpartan1980/aber-valley-air/commits/main/data.html">Page history</a></p>
 </div></footer>
 </body>
 </html>
