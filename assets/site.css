@@ -13,6 +13,8 @@
   --guide: #8a6d3b;
   --band: #eef3fb;
   --band-evening: #f5eddb;
+  --band-night: #e9eef4;
+  --episode: #c2410c;
   --missing: #9aa3ab;
   --daqi-low: #2e7d32;
   --daqi-moderate: #b26a00;
@@ -43,7 +45,10 @@ h3 { font-size: 1rem; margin: 1rem 0 .4rem; }
 .chart-wrap { overflow-x: auto; }
 .chart { width: 100%; height: auto; display: block; }
 .chart-wrap .chart { min-width: 560px; }
-.grid line { stroke: var(--line); stroke-width: 1; }
+.chart-grid { stroke: var(--line); stroke-width: 1; }
+.subhead { font-size: .95rem; margin: .6rem 0 .35rem; }
+.plain-list { margin: .2rem 0 .7rem; padding-left: 1.1rem; }
+.plain-list li { margin-bottom: .3rem; }
 .guide { stroke: var(--guide); stroke-width: 1.2; stroke-dasharray: 4 3; }
 .guide-label { fill: var(--guide); font-size: 10px; }
 .axis { fill: var(--muted); font-size: 11px; }
@@ -53,6 +58,39 @@ h3 { font-size: 1rem; margin: 1rem 0 .4rem; }
 .series-roof { stroke: var(--series-roof); stroke-dasharray: 6 3; }
 .band { fill: var(--band); }
 .band-evening { fill: var(--band-evening); }
+.band-night { fill: var(--band-night); }
+.range-garden { fill: var(--series-garden); opacity: .13; }
+.range-roof { fill: var(--series-roof); opacity: .12; }
+.accuracy-band { fill: var(--guide); opacity: .16; }
+.episode-marker { fill: var(--episode); stroke: var(--card); stroke-width: .8; }
+.episode-marker:hover { fill: #7c2d12; }
+.comp-garden { fill: var(--series-garden); }
+.comp-roof { fill: var(--series-roof); }
+.hm-1 { fill: #deebf7; } .hm-2 { fill: #c6dbef; } .hm-3 { fill: #9ecae1; }
+.hm-4 { fill: #6baed6; } .hm-5 { fill: #3182bd; } .hm-6 { fill: #08519c; }
+.hm-7 { fill: #08306b; } .hm-empty { fill: #e5e7eb; }
+.hm-bg-1 { background: #deebf7; } .hm-bg-2 { background: #c6dbef; }
+.hm-bg-3 { background: #9ecae1; } .hm-bg-4 { background: #6baed6; }
+.hm-bg-5 { background: #3182bd; } .hm-bg-6 { background: #08519c; }
+.hm-bg-7 { background: #08306b; } .hm-bg-empty { background: #e5e7eb; }
+.heatmap-legend { display: flex; flex-wrap: wrap; gap: .35rem .9rem; font-size: .8rem; color: var(--muted); margin-top: .5rem; align-items: center; }
+.heatmap-legend span.item { display: inline-flex; align-items: center; gap: .3rem; }
+.hm-swatch { display: inline-block; width: 12px; height: 12px; border-radius: 2px; }
+.two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; align-items: start; }
+.two-col > * { min-width: 0; }
+.chart-wrap .chart.compact { min-width: 320px; }
+.chart-wrap .chart.heatmap { min-width: 280px; }
+.chart-wrap .chart.scatter { min-width: 320px; }
+.bullet-track { fill: var(--line); opacity: .45; }
+.bullet-bar-garden { fill: var(--series-garden); }
+.bullet-bar-roof { fill: var(--series-roof); }
+.bullet-whisker { stroke: var(--ink); stroke-width: 1.5; }
+.bullet-label { fill: var(--ink); font-size: 13px; font-weight: 600; }
+.bullet-days { fill: var(--muted); font-size: 10px; }
+.identity-line { stroke: var(--muted); stroke-width: 1.2; stroke-dasharray: 4 3; }
+.scatter-point { fill: var(--muted); opacity: .35; }
+.scatter-episode { fill: var(--episode); opacity: .9; }
+.scatter-axis-label { fill: var(--muted); font-size: 11px; }
 .now-marker { stroke: var(--ink); stroke-width: 1; stroke-dasharray: 2 2; }
 .now-label { fill: var(--muted); font-size: 10px; }
 .clip-note { fill: #8a3b12; font-size: 11px; font-weight: 600; }
