@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light dark;
   --ink: #1f2328;
   --muted: #5b636b;
   --line: #d8dee4;
@@ -20,6 +21,10 @@
   --daqi-moderate: #b26a00;
   --daqi-high: #c62828;
   --daqi-veryhigh: #6a1b9a;
+  --tooltip-bg: #1f2328;
+  --tooltip-fg: #fff;
+  --stale-bg: #fdecea;
+  --stale-line: #e0b4b0;
 }
 * { box-sizing: border-box; }
 body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.55; }
@@ -115,13 +120,13 @@ h3 { font-size: 1rem; margin: 1rem 0 .4rem; }
 .ep-table { font-size: .86rem; }
 .now-marker { stroke: var(--ink); stroke-width: 1; stroke-dasharray: 2 2; }
 .now-label { fill: var(--muted); font-size: 10px; }
-.clip-note { fill: #8a3b12; font-size: 11px; font-weight: 600; }
+.clip-note { fill: var(--guide); font-size: 11px; font-weight: 600; }
 .end-label { fill: var(--ink); font-size: 11px; }
 .missing-tick { stroke: var(--missing); stroke-width: 2; }
 .sparkline { width: 100%; max-width: 190px; height: 36px; display: block; margin-top: .45rem; }
 .spark-baseline { stroke: var(--line); stroke-width: 1; }
 .sparkline-empty { font-size: .78rem; margin-top: .45rem; }
-.stale-banner { margin-bottom: 1.2rem; border-color: #e0b4b0; background: #fdecea; }
+.stale-banner { margin-bottom: 1.2rem; border-color: var(--stale-line); background: var(--stale-bg); }
 .wind-row { display: flex; align-items: center; gap: .7rem; }
 .wind-arrow { width: 38px; height: 38px; flex: 0 0 auto; }
 .wind-arrow circle { fill: none; stroke: var(--line); stroke-width: 1.5; }
@@ -153,5 +158,51 @@ footer p { margin: .25rem 0; }
 .generated { font-size: .82rem; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .chart-wrap { position: relative; }
-.chart-tooltip { position: fixed; z-index: 100; max-width: 260px; padding: .4rem .55rem; border-radius: 6px; background: var(--ink); color: #fff; font-size: .78rem; line-height: 1.35; white-space: pre-line; pointer-events: none; box-shadow: 0 2px 8px rgba(0, 0, 0, .25); }
+.chart-tooltip { position: fixed; z-index: 100; max-width: 260px; padding: .4rem .55rem; border-radius: 6px; background: var(--tooltip-bg); color: var(--tooltip-fg); font-size: .78rem; line-height: 1.35; white-space: pre-line; pointer-events: none; box-shadow: 0 2px 8px rgba(0, 0, 0, .25); }
 .chart-wrap:focus-visible, .chart-wrap svg.chart:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.dot-garden { fill: var(--series-garden); }
+.dot-roof { fill: var(--series-roof); }
+.rose-wrap { max-width: 480px; margin: .4rem auto 0; }
+.rose-grid { fill: none; stroke: var(--line); stroke-width: 1; }
+.rose-spoke { stroke: var(--line); stroke-width: 1; }
+.rose-petal { stroke: var(--card); stroke-width: .6; }
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #e6edf3;
+    --muted: #9aa7b4;
+    --line: #30363d;
+    --bg: #0d1117;
+    --card: #161b22;
+    --accent: #58a6ff;
+    --focus: #79c0ff;
+    --notice-bg: #2b2412;
+    --notice-line: #5c4a1f;
+    --series-garden: #ff8a80;
+    --series-roof: #8ab4f8;
+    --guide: #d4a373;
+    --band: #1c2431;
+    --band-evening: #33291a;
+    --band-baseline: #1b2532;
+    --episode: #ff9e64;
+    --missing: #6b7684;
+    --daqi-low: #66bb6a;
+    --daqi-moderate: #ffb74d;
+    --daqi-high: #ef5350;
+    --daqi-veryhigh: #ba68c8;
+    --tooltip-bg: #f0f4f8;
+    --tooltip-fg: #0d1117;
+    --stale-bg: #2a1717;
+    --stale-line: #6e2f2b;
+  }
+  .hm-1 { fill: #1c2f45; } .hm-2 { fill: #24415f; } .hm-3 { fill: #2f587f; }
+  .hm-4 { fill: #3f74a3; } .hm-5 { fill: #5a96c7; } .hm-6 { fill: #84b9e3; }
+  .hm-7 { fill: #c4e0f7; } .hm-empty { fill: #343a40; }
+  .hm-bg-1 { background: #1c2f45; } .hm-bg-2 { background: #24415f; }
+  .hm-bg-3 { background: #2f587f; } .hm-bg-4 { background: #3f74a3; }
+  .hm-bg-5 { background: #5a96c7; } .hm-bg-6 { background: #84b9e3; }
+  .hm-bg-7 { background: #c4e0f7; } .hm-bg-empty { background: #343a40; }
+  .ep-wind-1 { fill: #dbeafe; } .ep-wind-2 { fill: #bfdbfe; }
+  .ep-wind-3 { fill: #93c5fd; } .ep-wind-4 { fill: #60a5fa; }
+  .ep-wind-5 { fill: #3b82f6; }
+  .ep-wind-na { stroke: var(--muted); }
+}

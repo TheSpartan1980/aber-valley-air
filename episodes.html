@@ -16,6 +16,9 @@
 <meta name="twitter:title" content="Episodes — Aber Valley Air">
 <meta name="twitter:description" content="Both-unit PM2.5 episodes in Abertridwr: start times, peaks, wind, paired sensor charts and an episode table.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f8fa">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d1117">
 <link rel="alternate icon" href="assets/favicon.ico" sizes="16x16">
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/charts.js" defer></script>
@@ -309,6 +312,69 @@ single-sensor spike is a local artefact and never becomes an episode.</p>
   <p class="muted">Dot size grows with duration; colour shows wind speed; arrows show the
   direction the wind comes from; hollow dots have no wind reading. Shaded windows are the
   morning baseline (08:00–11:00) and evening (17:00–23:00), UK local time.</p>
+</div>
+<div class="card">
+  <h3>Wind rose for episodes</h3>
+  <div class="rose-wrap"><div class="chart-wrap"><svg viewBox="0 0 460 430" role="img" class="chart wind-rose" aria-labelledby="wind-rose-title wind-rose-desc">
+<title id="wind-rose-title">Wind rose for both-unit episodes</title>
+<desc id="wind-rose-desc">Petal length is the number of episodes by the direction the wind comes from, stacked by wind speed; N is north (wind from the north).</desc>
+<circle cx="230" cy="210" r="37.5" class="rose-grid"/>
+<text x="234" y="175.5" class="axis">5</text>
+<circle cx="230" cy="210" r="75.0" class="rose-grid"/>
+<text x="234" y="138.0" class="axis">10</text>
+<circle cx="230" cy="210" r="112.5" class="rose-grid"/>
+<text x="234" y="100.5" class="axis">15</text>
+<circle cx="230" cy="210" r="150.0" class="rose-grid"/>
+<text x="234" y="63.0" class="axis">20</text>
+<line x1="230" y1="210" x2="230.0" y2="60.0" class="rose-spoke"/>
+<line x1="230" y1="210" x2="336.1" y2="103.9" class="rose-spoke"/>
+<line x1="230" y1="210" x2="380.0" y2="210.0" class="rose-spoke"/>
+<line x1="230" y1="210" x2="336.1" y2="316.1" class="rose-spoke"/>
+<line x1="230" y1="210" x2="230.0" y2="360.0" class="rose-spoke"/>
+<line x1="230" y1="210" x2="123.9" y2="316.1" class="rose-spoke"/>
+<line x1="230" y1="210" x2="80.0" y2="210.0" class="rose-spoke"/>
+<line x1="230" y1="210" x2="123.9" y2="103.9" class="rose-spoke"/>
+<text x="230.0" y="42.0" class="axis" text-anchor="middle">N</text>
+<text x="351.6" y="92.4" class="axis" text-anchor="middle">NE</text>
+<text x="402.0" y="214.0" class="axis" text-anchor="middle">E</text>
+<text x="351.6" y="335.6" class="axis" text-anchor="middle">SE</text>
+<text x="230.0" y="386.0" class="axis" text-anchor="middle">S</text>
+<text x="108.4" y="335.6" class="axis" text-anchor="middle">SW</text>
+<text x="58.0" y="214.0" class="axis" text-anchor="middle">W</text>
+<text x="108.4" y="92.4" class="axis" text-anchor="middle">NW</text>
+<path d="M230.0,210.0 L231.8,202.7 A7.5,7.5 0 0 1 233.9,203.6 Z" class="rose-petal ep-wind-2" data-tip="NNE: 1 episode with wind 2–5 m/s"><title>NNE: 1 episode with wind 2–5 m/s</title></path>
+<path d="M230.0,210.0 L234.4,203.9 A7.5,7.5 0 0 1 236.1,205.6 Z" class="rose-petal ep-wind-2" data-tip="NE: 1 episode with wind 2–5 m/s"><title>NE: 1 episode with wind 2–5 m/s</title></path>
+<path d="M234.4,203.9 L247.6,185.7 A30.0,30.0 0 0 1 254.3,192.4 L236.1,205.6 A7.5,7.5 0 0 0 234.4,203.9 Z" class="rose-petal ep-wind-3" data-tip="NE: 3 episodes with wind 5–8 m/s"><title>NE: 3 episodes with wind 5–8 m/s</title></path>
+<path d="M230.0,210.0 L242.8,202.2 A15.0,15.0 0 0 1 244.6,206.5 Z" class="rose-petal ep-wind-2" data-tip="ENE: 2 episodes with wind 2–5 m/s"><title>ENE: 2 episodes with wind 2–5 m/s</title></path>
+<path d="M242.8,202.2 L249.2,198.2 A22.5,22.5 0 0 1 251.9,204.7 L244.6,206.5 A15.0,15.0 0 0 0 242.8,202.2 Z" class="rose-petal ep-wind-3" data-tip="ENE: 1 episode with wind 5–8 m/s"><title>ENE: 1 episode with wind 5–8 m/s</title></path>
+<path d="M249.2,198.2 L262.0,190.4 A37.5,37.5 0 0 1 266.5,201.2 L251.9,204.7 A22.5,22.5 0 0 0 249.2,198.2 Z" class="rose-petal ep-wind-4" data-tip="ENE: 2 episodes with wind 8–12 m/s"><title>ENE: 2 episodes with wind 8–12 m/s</title></path>
+<path d="M230.0,210.0 L237.4,208.8 A7.5,7.5 0 0 1 237.4,211.2 Z" class="rose-petal ep-wind-1" data-tip="E: 1 episode with wind &lt; 2 m/s"><title>E: 1 episode with wind &lt; 2 m/s</title></path>
+<path d="M237.4,208.8 L296.7,199.4 A67.5,67.5 0 0 1 296.7,220.6 L237.4,211.2 A7.5,7.5 0 0 0 237.4,208.8 Z" class="rose-petal ep-wind-2" data-tip="E: 8 episodes with wind 2–5 m/s"><title>E: 8 episodes with wind 2–5 m/s</title></path>
+<path d="M296.7,199.4 L318.9,195.9 A90.0,90.0 0 0 1 318.9,224.1 L296.7,220.6 A67.5,67.5 0 0 0 296.7,199.4 Z" class="rose-petal ep-wind-3" data-tip="E: 3 episodes with wind 5–8 m/s"><title>E: 3 episodes with wind 5–8 m/s</title></path>
+<path d="M318.9,195.9 L341.1,192.4 A112.5,112.5 0 0 1 341.1,227.6 L318.9,224.1 A90.0,90.0 0 0 0 318.9,195.9 Z" class="rose-petal ep-wind-4" data-tip="E: 3 episodes with wind 8–12 m/s"><title>E: 3 episodes with wind 8–12 m/s</title></path>
+<path d="M341.1,192.4 L348.5,191.2 A120.0,120.0 0 0 1 348.5,228.8 L341.1,227.6 A112.5,112.5 0 0 0 341.1,192.4 Z" class="rose-petal ep-wind-5" data-tip="E: 1 episode with wind 12+ m/s"><title>E: 1 episode with wind 12+ m/s</title></path>
+<path d="M230.0,210.0 L259.2,217.0 A30.0,30.0 0 0 1 255.6,225.7 Z" class="rose-petal ep-wind-2" data-tip="ESE: 4 episodes with wind 2–5 m/s"><title>ESE: 4 episodes with wind 2–5 m/s</title></path>
+<path d="M259.2,217.0 L273.8,220.5 A45.0,45.0 0 0 1 268.4,233.5 L255.6,225.7 A30.0,30.0 0 0 0 259.2,217.0 Z" class="rose-petal ep-wind-3" data-tip="ESE: 2 episodes with wind 5–8 m/s"><title>ESE: 2 episodes with wind 5–8 m/s</title></path>
+<path d="M273.8,220.5 L288.3,224.0 A60.0,60.0 0 0 1 281.2,241.3 L268.4,233.5 A45.0,45.0 0 0 0 273.8,220.5 Z" class="rose-petal ep-wind-4" data-tip="ESE: 2 episodes with wind 8–12 m/s"><title>ESE: 2 episodes with wind 8–12 m/s</title></path>
+<path d="M288.3,224.0 L302.9,227.5 A75.0,75.0 0 0 1 293.9,249.2 L281.2,241.3 A60.0,60.0 0 0 0 288.3,224.0 Z" class="rose-petal ep-wind-5" data-tip="ESE: 2 episodes with wind 12+ m/s"><title>ESE: 2 episodes with wind 12+ m/s</title></path>
+<path d="M230.0,210.0 L248.2,223.2 A22.5,22.5 0 0 1 243.2,228.2 Z" class="rose-petal ep-wind-4" data-tip="SE: 3 episodes with wind 8–12 m/s"><title>SE: 3 episodes with wind 8–12 m/s</title></path>
+<path d="M248.2,223.2 L260.3,232.0 A37.5,37.5 0 0 1 252.0,240.3 L243.2,228.2 A22.5,22.5 0 0 0 248.2,223.2 Z" class="rose-petal ep-wind-5" data-tip="SE: 2 episodes with wind 12+ m/s"><title>SE: 2 episodes with wind 12+ m/s</title></path>
+<path d="M230.0,210.0 L226.5,224.6 A15.0,15.0 0 0 1 222.2,222.8 Z" class="rose-petal ep-wind-2" data-tip="SSW: 2 episodes with wind 2–5 m/s"><title>SSW: 2 episodes with wind 2–5 m/s</title></path>
+<path d="M230.0,210.0 L225.6,216.1 A7.5,7.5 0 0 1 223.9,214.4 Z" class="rose-petal ep-wind-2" data-tip="SW: 1 episode with wind 2–5 m/s"><title>SW: 1 episode with wind 2–5 m/s</title></path>
+<path d="M225.6,216.1 L216.8,228.2 A22.5,22.5 0 0 1 211.8,223.2 L223.9,214.4 A7.5,7.5 0 0 0 225.6,216.1 Z" class="rose-petal ep-wind-5" data-tip="SW: 2 episodes with wind 12+ m/s"><title>SW: 2 episodes with wind 12+ m/s</title></path>
+<path d="M230.0,210.0 L217.2,217.8 A15.0,15.0 0 0 1 215.4,213.5 Z" class="rose-petal ep-wind-2" data-tip="WSW: 2 episodes with wind 2–5 m/s"><title>WSW: 2 episodes with wind 2–5 m/s</title></path>
+<path d="M217.2,217.8 L210.8,221.8 A22.5,22.5 0 0 1 208.1,215.3 L215.4,213.5 A15.0,15.0 0 0 0 217.2,217.8 Z" class="rose-petal ep-wind-3" data-tip="WSW: 1 episode with wind 5–8 m/s"><title>WSW: 1 episode with wind 5–8 m/s</title></path>
+<path d="M210.8,221.8 L198.0,229.6 A37.5,37.5 0 0 1 193.5,218.8 L208.1,215.3 A22.5,22.5 0 0 0 210.8,221.8 Z" class="rose-petal ep-wind-4" data-tip="WSW: 2 episodes with wind 8–12 m/s"><title>WSW: 2 episodes with wind 8–12 m/s</title></path>
+<path d="M230.0,210.0 L222.6,211.2 A7.5,7.5 0 0 1 222.6,208.8 Z" class="rose-petal ep-wind-2" data-tip="W: 1 episode with wind 2–5 m/s"><title>W: 1 episode with wind 2–5 m/s</title></path>
+<path d="M222.6,211.2 L200.4,214.7 A30.0,30.0 0 0 1 200.4,205.3 L222.6,208.8 A7.5,7.5 0 0 0 222.6,211.2 Z" class="rose-petal ep-wind-3" data-tip="W: 3 episodes with wind 5–8 m/s"><title>W: 3 episodes with wind 5–8 m/s</title></path>
+<path d="M200.4,214.7 L178.1,218.2 A52.5,52.5 0 0 1 178.1,201.8 L200.4,205.3 A30.0,30.0 0 0 0 200.4,214.7 Z" class="rose-petal ep-wind-4" data-tip="W: 3 episodes with wind 8–12 m/s"><title>W: 3 episodes with wind 8–12 m/s</title></path>
+<path d="M230.0,210.0 L222.7,208.2 A7.5,7.5 0 0 1 223.6,206.1 Z" class="rose-petal ep-wind-3" data-tip="WNW: 1 episode with wind 5–8 m/s"><title>WNW: 1 episode with wind 5–8 m/s</title></path>
+<path d="M230.0,210.0 L223.9,205.6 A7.5,7.5 0 0 1 225.6,203.9 Z" class="rose-petal ep-wind-3" data-tip="NW: 1 episode with wind 5–8 m/s"><title>NW: 1 episode with wind 5–8 m/s</title></path>
+<path d="M230.0,210.0 L226.1,203.6 A7.5,7.5 0 0 1 228.2,202.7 Z" class="rose-petal ep-wind-2" data-tip="NNW: 1 episode with wind 2–5 m/s"><title>NNW: 1 episode with wind 2–5 m/s</title></path>
+</svg></div></div>
+  <div class="strip-legend"><span class="item"><strong>Wind speed:</strong></span><span class="item"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="6" class="ep-wind-1"/></svg>&lt; 2 m/s</span><span class="item"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="6" class="ep-wind-2"/></svg>2–5 m/s</span><span class="item"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="6" class="ep-wind-3"/></svg>5–8 m/s</span><span class="item"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="6" class="ep-wind-4"/></svg>8–12 m/s</span><span class="item"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="6" class="ep-wind-5"/></svg>12+ m/s</span></div>
+  <p class="muted">Petal length is the number of episodes by the direction the wind comes from;
+  sectors are 16 compass points with N at the top, stacked by wind speed. All 61 episodes have wind.</p>
 </div>
 <div class="card">
   <h3>Both units rising together</h3>
@@ -756,7 +822,7 @@ single-sensor spike is a local artefact and never becomes an episode.</p>
 <footer><div class="wrap">
 <p>Indicative monitoring from two low-cost Enviro+ sensors in Abertridwr. Not regulatory data.
 Data <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
-<p class="generated">Generated <time datetime="2026-12-31T14:00:50Z">2026-12-31 14:00 GMT</time> · <a href="https://github.com/TheSpartan1980/aber-valley-air/commits/main/episodes.html">Page history</a></p>
+<p class="generated">Generated <time datetime="2026-12-31T14:07:19Z">2026-12-31 14:07 GMT</time> · <a href="https://github.com/TheSpartan1980/aber-valley-air/commits/main/episodes.html">Page history</a></p>
 </div></footer>
 </body>
 </html>
