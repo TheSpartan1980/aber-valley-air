@@ -1,0 +1,987 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-GB">
+  <title type="text">Aber Valley Air episodes</title>
+  <subtitle type="text">Both-unit PM2.5 episodes from two low-cost Enviro+ sensors in Abertridwr, Aber Valley.</subtitle>
+  <id>https://thespartan1980.github.io/aber-valley-air/feed.xml</id>
+  <link href="https://thespartan1980.github.io/aber-valley-air/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html" rel="alternate" type="text/html"/>
+  <updated>2026-12-31T15:03:19Z</updated>
+  <author><name>Aber Valley Air</name><uri>https://thespartan1980.github.io/aber-valley-air/</uri></author>
+  <rights type="text">CC BY 4.0</rights>
+  <entry>
+    <title type="text">PM2.5 episode 23 Dec 2026 04:41–05:01 GMT, peak 28.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261223T0441Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261223T0441Z" rel="alternate" type="text/html"/>
+    <published>2026-12-23T04:41:00Z</published>
+    <updated>2026-12-23T05:01:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-23 04:41 GMT (UK local)
+End (last elevated minute): 2026-12-23 05:01 GMT
+Duration: 21 min (21 qualifying minutes)
+Peak PM2.5: 28.0 µg/m³
+Mean PM2.5: garden 18.3 µg/m³, roof 19.1 µg/m³
+Wind: 240° at 11.5 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261223T0441Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 20 Dec 2026 04:27–04:34 GMT, peak 39.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261220T0427Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261220T0427Z" rel="alternate" type="text/html"/>
+    <published>2026-12-20T04:27:00Z</published>
+    <updated>2026-12-20T04:34:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-20 04:27 GMT (UK local)
+End (last elevated minute): 2026-12-20 04:34 GMT
+Duration: 6 min (6 qualifying minutes)
+Peak PM2.5: 39.0 µg/m³
+Mean PM2.5: garden 16.5 µg/m³, roof 19.0 µg/m³
+Wind: 347° at 3.2 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261220T0427Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 19 Dec 2026 15:35–15:44 GMT, peak 25.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261219T1535Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261219T1535Z" rel="alternate" type="text/html"/>
+    <published>2026-12-19T15:35:00Z</published>
+    <updated>2026-12-19T15:44:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-19 15:35 GMT (UK local)
+End (last elevated minute): 2026-12-19 15:44 GMT
+Duration: 5 min (5 qualifying minutes)
+Peak PM2.5: 25.0 µg/m³
+Mean PM2.5: garden 18.4 µg/m³, roof 13.4 µg/m³
+Wind: 105° at 8.7 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261219T1535Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 17 Dec 2026 06:18–06:35 GMT, peak 16.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261217T0618Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261217T0618Z" rel="alternate" type="text/html"/>
+    <published>2026-12-17T06:18:00Z</published>
+    <updated>2026-12-17T06:35:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-17 06:18 GMT (UK local)
+End (last elevated minute): 2026-12-17 06:35 GMT
+Duration: 11 min (11 qualifying minutes)
+Peak PM2.5: 16.0 µg/m³
+Mean PM2.5: garden 9.4 µg/m³, roof 12.3 µg/m³
+Wind: 245° at 4.8 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261217T0618Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 17 Dec 2026 05:00–06:13 GMT, peak 16.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261217T0500Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261217T0500Z" rel="alternate" type="text/html"/>
+    <published>2026-12-17T05:00:00Z</published>
+    <updated>2026-12-17T06:13:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-17 05:00 GMT (UK local)
+End (last elevated minute): 2026-12-17 06:13 GMT
+Duration: 1 h 05 min (65 qualifying minutes)
+Peak PM2.5: 16.0 µg/m³
+Mean PM2.5: garden 10.7 µg/m³, roof 10.7 µg/m³
+Wind: 213° at 4.5 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261217T0500Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 16 Dec 2026 22:30 GMT – 17 Dec 2026 04:51 GMT, peak 33.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261216T2230Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261216T2230Z" rel="alternate" type="text/html"/>
+    <published>2026-12-16T22:30:00Z</published>
+    <updated>2026-12-17T04:51:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-16 22:30 GMT (UK local)
+End (last elevated minute): 2026-12-17 04:51 GMT
+Duration: 6 h 18 min (378 qualifying minutes)
+Peak PM2.5: 33.0 µg/m³
+Mean PM2.5: garden 19.9 µg/m³, roof 21.9 µg/m³
+Wind: 246° at 4.8 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261216T2230Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 16 Dec 2026 21:35–21:54 GMT, peak 27.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261216T2135Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261216T2135Z" rel="alternate" type="text/html"/>
+    <published>2026-12-16T21:35:00Z</published>
+    <updated>2026-12-16T21:54:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-16 21:35 GMT (UK local)
+End (last elevated minute): 2026-12-16 21:54 GMT
+Duration: 16 min (16 qualifying minutes)
+Peak PM2.5: 27.0 µg/m³
+Mean PM2.5: garden 14.9 µg/m³, roof 14.7 µg/m³
+Wind: 273° at 4.9 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261216T2135Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 13 Dec 2026 10:06–10:36 GMT, peak 20.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261213T1006Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261213T1006Z" rel="alternate" type="text/html"/>
+    <published>2026-12-13T10:06:00Z</published>
+    <updated>2026-12-13T10:36:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-13 10:06 GMT (UK local)
+End (last elevated minute): 2026-12-13 10:36 GMT
+Duration: 26 min (26 qualifying minutes)
+Peak PM2.5: 20.0 µg/m³
+Mean PM2.5: garden 9.9 µg/m³, roof 12.1 µg/m³
+Wind: 250° at 7.1 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261213T1006Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 12 Dec 2026 12:59–13:05 GMT, peak 26.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261212T1259Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261212T1259Z" rel="alternate" type="text/html"/>
+    <published>2026-12-12T12:59:00Z</published>
+    <updated>2026-12-12T13:05:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-12 12:59 GMT (UK local)
+End (last elevated minute): 2026-12-12 13:05 GMT
+Duration: 5 min (5 qualifying minutes)
+Peak PM2.5: 26.0 µg/m³
+Mean PM2.5: garden 8.2 µg/m³, roof 24.6 µg/m³
+Wind: 220° at 2.4 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261212T1259Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 12 Dec 2026 08:59–12:43 GMT, peak 52.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261212T0859Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261212T0859Z" rel="alternate" type="text/html"/>
+    <published>2026-12-12T08:59:00Z</published>
+    <updated>2026-12-12T12:43:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-12 08:59 GMT (UK local)
+End (last elevated minute): 2026-12-12 12:43 GMT
+Duration: 3 h 39 min (219 qualifying minutes)
+Peak PM2.5: 52.0 µg/m³
+Mean PM2.5: garden 28.0 µg/m³, roof 35.3 µg/m³
+Wind: 204° at 3.3 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261212T0859Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 08 Dec 2026 21:33 GMT – 09 Dec 2026 06:13 GMT, peak 19.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T2133Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T2133Z" rel="alternate" type="text/html"/>
+    <published>2026-12-08T21:33:00Z</published>
+    <updated>2026-12-09T06:13:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-08 21:33 GMT (UK local)
+End (last elevated minute): 2026-12-09 06:13 GMT
+Duration: 7 h 45 min (465 qualifying minutes)
+Peak PM2.5: 19.0 µg/m³
+Mean PM2.5: garden 10.3 µg/m³, roof 11.8 µg/m³
+Wind: 266° at 7.6 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T2133Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 08 Dec 2026 20:56–21:10 GMT, peak 10.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T2056Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T2056Z" rel="alternate" type="text/html"/>
+    <published>2026-12-08T20:56:00Z</published>
+    <updated>2026-12-08T21:10:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-08 20:56 GMT (UK local)
+End (last elevated minute): 2026-12-08 21:10 GMT
+Duration: 7 min (7 qualifying minutes)
+Peak PM2.5: 10.0 µg/m³
+Mean PM2.5: garden 8.6 µg/m³, roof 8.9 µg/m³
+Wind: 266° at 10.6 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T2056Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 08 Dec 2026 20:45–20:50 GMT, peak 10.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T2045Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T2045Z" rel="alternate" type="text/html"/>
+    <published>2026-12-08T20:45:00Z</published>
+    <updated>2026-12-08T20:50:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-08 20:45 GMT (UK local)
+End (last elevated minute): 2026-12-08 20:50 GMT
+Duration: 5 min (5 qualifying minutes)
+Peak PM2.5: 10.0 µg/m³
+Mean PM2.5: garden 8.4 µg/m³, roof 9.4 µg/m³
+Wind: 267° at 9.5 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T2045Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 08 Dec 2026 20:24–20:39 GMT, peak 11.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T2024Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T2024Z" rel="alternate" type="text/html"/>
+    <published>2026-12-08T20:24:00Z</published>
+    <updated>2026-12-08T20:39:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-08 20:24 GMT (UK local)
+End (last elevated minute): 2026-12-08 20:39 GMT
+Duration: 9 min (9 qualifying minutes)
+Peak PM2.5: 11.0 µg/m³
+Mean PM2.5: garden 8.4 µg/m³, roof 9.3 µg/m³
+Wind: 273° at 10.6 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T2024Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 08 Dec 2026 19:15–20:19 GMT, peak 12.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T1915Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T1915Z" rel="alternate" type="text/html"/>
+    <published>2026-12-08T19:15:00Z</published>
+    <updated>2026-12-08T20:19:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-08 19:15 GMT (UK local)
+End (last elevated minute): 2026-12-08 20:19 GMT
+Duration: 42 min (42 qualifying minutes)
+Peak PM2.5: 12.0 µg/m³
+Mean PM2.5: garden 8.8 µg/m³, roof 9.3 µg/m³
+Wind: 258° at 9.2 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T1915Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 08 Dec 2026 07:37–13:10 GMT, peak 21.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T0737Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T0737Z" rel="alternate" type="text/html"/>
+    <published>2026-12-08T07:37:00Z</published>
+    <updated>2026-12-08T13:10:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-08 07:37 GMT (UK local)
+End (last elevated minute): 2026-12-08 13:10 GMT
+Duration: 4 h 59 min (299 qualifying minutes)
+Peak PM2.5: 21.0 µg/m³
+Mean PM2.5: garden 10.9 µg/m³, roof 12.3 µg/m³
+Wind: 261° at 5.5 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T0737Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 08 Dec 2026 05:50–06:57 GMT, peak 14.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T0550Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T0550Z" rel="alternate" type="text/html"/>
+    <published>2026-12-08T05:50:00Z</published>
+    <updated>2026-12-08T06:57:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-08 05:50 GMT (UK local)
+End (last elevated minute): 2026-12-08 06:57 GMT
+Duration: 50 min (50 qualifying minutes)
+Peak PM2.5: 14.0 µg/m³
+Mean PM2.5: garden 8.8 µg/m³, roof 10.3 µg/m³
+Wind: 317° at 5.8 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T0550Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 08 Dec 2026 05:35–05:45 GMT, peak 12.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T0535Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T0535Z" rel="alternate" type="text/html"/>
+    <published>2026-12-08T05:35:00Z</published>
+    <updated>2026-12-08T05:45:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-08 05:35 GMT (UK local)
+End (last elevated minute): 2026-12-08 05:45 GMT
+Duration: 6 min (6 qualifying minutes)
+Peak PM2.5: 12.0 µg/m³
+Mean PM2.5: garden 8.8 µg/m³, roof 9.8 µg/m³
+Wind: 286° at 6.3 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261208T0535Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 05 Dec 2026 06:03 GMT – 08 Dec 2026 04:51 GMT, peak 100.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261205T0603Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261205T0603Z" rel="alternate" type="text/html"/>
+    <published>2026-12-05T06:03:00Z</published>
+    <updated>2026-12-08T04:51:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-05 06:03 GMT (UK local)
+End (last elevated minute): 2026-12-08 04:51 GMT
+Duration: 70 h 06 min (4206 qualifying minutes)
+Peak PM2.5: 100.0 µg/m³
+Mean PM2.5: garden 31.1 µg/m³, roof 35.3 µg/m³
+Wind: 104° at 3.7 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261205T0603Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 04 Dec 2026 11:21 GMT – 05 Dec 2026 03:03 GMT, peak 48.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T1121Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T1121Z" rel="alternate" type="text/html"/>
+    <published>2026-12-04T11:21:00Z</published>
+    <updated>2026-12-05T03:03:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-04 11:21 GMT (UK local)
+End (last elevated minute): 2026-12-05 03:03 GMT
+Duration: 15 h 06 min (906 qualifying minutes)
+Peak PM2.5: 48.0 µg/m³
+Mean PM2.5: garden 15.9 µg/m³, roof 19.4 µg/m³
+Wind: 94° at 3.4 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T1121Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 04 Dec 2026 11:05–11:14 GMT, peak 13.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T1105Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T1105Z" rel="alternate" type="text/html"/>
+    <published>2026-12-04T11:05:00Z</published>
+    <updated>2026-12-04T11:14:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-04 11:05 GMT (UK local)
+End (last elevated minute): 2026-12-04 11:14 GMT
+Duration: 6 min (6 qualifying minutes)
+Peak PM2.5: 13.0 µg/m³
+Mean PM2.5: garden 8.5 µg/m³, roof 10.5 µg/m³
+Wind: 103° at 4.8 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T1105Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 04 Dec 2026 10:51–10:58 GMT, peak 13.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T1051Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T1051Z" rel="alternate" type="text/html"/>
+    <published>2026-12-04T10:51:00Z</published>
+    <updated>2026-12-04T10:58:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-04 10:51 GMT (UK local)
+End (last elevated minute): 2026-12-04 10:58 GMT
+Duration: 7 min (7 qualifying minutes)
+Peak PM2.5: 13.0 µg/m³
+Mean PM2.5: garden 8.7 µg/m³, roof 10.6 µg/m³
+Wind: 64° at 4.7 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T1051Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 04 Dec 2026 08:38–08:59 GMT, peak 17.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T0838Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T0838Z" rel="alternate" type="text/html"/>
+    <published>2026-12-04T08:38:00Z</published>
+    <updated>2026-12-04T08:59:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-04 08:38 GMT (UK local)
+End (last elevated minute): 2026-12-04 08:59 GMT
+Duration: 15 min (15 qualifying minutes)
+Peak PM2.5: 17.0 µg/m³
+Mean PM2.5: garden 8.3 µg/m³, roof 12.7 µg/m³
+Wind: 93° at 3.4 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T0838Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 04 Dec 2026 07:33–08:31 GMT, peak 26.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T0733Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T0733Z" rel="alternate" type="text/html"/>
+    <published>2026-12-04T07:33:00Z</published>
+    <updated>2026-12-04T08:31:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-04 07:33 GMT (UK local)
+End (last elevated minute): 2026-12-04 08:31 GMT
+Duration: 44 min (44 qualifying minutes)
+Peak PM2.5: 26.0 µg/m³
+Mean PM2.5: garden 8.6 µg/m³, roof 17.6 µg/m³
+Wind: 75° at 6.6 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T0733Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 04 Dec 2026 07:18–07:27 GMT, peak 25.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T0718Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T0718Z" rel="alternate" type="text/html"/>
+    <published>2026-12-04T07:18:00Z</published>
+    <updated>2026-12-04T07:27:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-04 07:18 GMT (UK local)
+End (last elevated minute): 2026-12-04 07:27 GMT
+Duration: 7 min (7 qualifying minutes)
+Peak PM2.5: 25.0 µg/m³
+Mean PM2.5: garden 9.1 µg/m³, roof 22.9 µg/m³
+Wind: 74° at 8.1 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T0718Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 04 Dec 2026 04:22–07:12 GMT, peak 30.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T0422Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T0422Z" rel="alternate" type="text/html"/>
+    <published>2026-12-04T04:22:00Z</published>
+    <updated>2026-12-04T07:12:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-04 04:22 GMT (UK local)
+End (last elevated minute): 2026-12-04 07:12 GMT
+Duration: 2 h 26 min (146 qualifying minutes)
+Peak PM2.5: 30.0 µg/m³
+Mean PM2.5: garden 14.7 µg/m³, roof 19.5 µg/m³
+Wind: 72° at 3.2 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T0422Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 04 Dec 2026 03:59–04:16 GMT, peak 23.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T0359Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T0359Z" rel="alternate" type="text/html"/>
+    <published>2026-12-04T03:59:00Z</published>
+    <updated>2026-12-04T04:16:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-04 03:59 GMT (UK local)
+End (last elevated minute): 2026-12-04 04:16 GMT
+Duration: 11 min (11 qualifying minutes)
+Peak PM2.5: 23.0 µg/m³
+Mean PM2.5: garden 20.1 µg/m³, roof 8.6 µg/m³
+Wind: 84° at 5.5 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261204T0359Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 03 Dec 2026 06:05–06:13 GMT, peak 259.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261203T0605Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261203T0605Z" rel="alternate" type="text/html"/>
+    <published>2026-12-03T06:05:00Z</published>
+    <updated>2026-12-03T06:13:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-03 06:05 GMT (UK local)
+End (last elevated minute): 2026-12-03 06:13 GMT
+Duration: 8 min (8 qualifying minutes)
+Peak PM2.5: 259.0 µg/m³
+Mean PM2.5: garden 67.1 µg/m³, roof 56.9 µg/m³
+Wind: 42° at 5.3 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261203T0605Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 03 Dec 2026 04:45–04:49 GMT, peak 57.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261203T0445Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261203T0445Z" rel="alternate" type="text/html"/>
+    <published>2026-12-03T04:45:00Z</published>
+    <updated>2026-12-03T04:49:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-12-03 04:45 GMT (UK local)
+End (last elevated minute): 2026-12-03 04:49 GMT
+Duration: 5 min (5 qualifying minutes)
+Peak PM2.5: 57.0 µg/m³
+Mean PM2.5: garden 32.4 µg/m³, roof 32.4 µg/m³
+Wind: 42° at 6.5 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261203T0445Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 29 Nov 2026 14:18–14:28 GMT, peak 21.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261129T1418Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261129T1418Z" rel="alternate" type="text/html"/>
+    <published>2026-11-29T14:18:00Z</published>
+    <updated>2026-11-29T14:28:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-29 14:18 GMT (UK local)
+End (last elevated minute): 2026-11-29 14:28 GMT
+Duration: 8 min (8 qualifying minutes)
+Peak PM2.5: 21.0 µg/m³
+Mean PM2.5: garden 11.9 µg/m³, roof 11.0 µg/m³
+Wind: 225° at 15.5 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261129T1418Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 29 Nov 2026 13:27–13:49 GMT, peak 17.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261129T1327Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261129T1327Z" rel="alternate" type="text/html"/>
+    <published>2026-11-29T13:27:00Z</published>
+    <updated>2026-11-29T13:49:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-29 13:27 GMT (UK local)
+End (last elevated minute): 2026-11-29 13:49 GMT
+Duration: 18 min (18 qualifying minutes)
+Peak PM2.5: 17.0 µg/m³
+Mean PM2.5: garden 9.2 µg/m³, roof 11.0 µg/m³
+Wind: 218° at 15.0 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261129T1327Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 28 Nov 2026 07:27–08:08 GMT, peak 18.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261128T0727Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261128T0727Z" rel="alternate" type="text/html"/>
+    <published>2026-11-28T07:27:00Z</published>
+    <updated>2026-11-28T08:08:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-28 07:27 GMT (UK local)
+End (last elevated minute): 2026-11-28 08:08 GMT
+Duration: 35 min (35 qualifying minutes)
+Peak PM2.5: 18.0 µg/m³
+Mean PM2.5: garden 9.7 µg/m³, roof 12.3 µg/m³
+Wind: 122° at 13.4 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261128T0727Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 28 Nov 2026 06:07–06:34 GMT, peak 12.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261128T0607Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261128T0607Z" rel="alternate" type="text/html"/>
+    <published>2026-11-28T06:07:00Z</published>
+    <updated>2026-11-28T06:34:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-28 06:07 GMT (UK local)
+End (last elevated minute): 2026-11-28 06:34 GMT
+Duration: 19 min (19 qualifying minutes)
+Peak PM2.5: 12.0 µg/m³
+Mean PM2.5: garden 8.7 µg/m³, roof 10.4 µg/m³
+Wind: 108° at 5.3 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261128T0607Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 28 Nov 2026 04:02–05:31 GMT, peak 18.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261128T0402Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261128T0402Z" rel="alternate" type="text/html"/>
+    <published>2026-11-28T04:02:00Z</published>
+    <updated>2026-11-28T05:31:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-28 04:02 GMT (UK local)
+End (last elevated minute): 2026-11-28 05:31 GMT
+Duration: 1 h 14 min (74 qualifying minutes)
+Peak PM2.5: 18.0 µg/m³
+Mean PM2.5: garden 9.5 µg/m³, roof 11.9 µg/m³
+Wind: 111° at 4.2 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261128T0402Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 28 Nov 2026 00:53–01:31 GMT, peak 12.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261128T0053Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261128T0053Z" rel="alternate" type="text/html"/>
+    <published>2026-11-28T00:53:00Z</published>
+    <updated>2026-11-28T01:31:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-28 00:53 GMT (UK local)
+End (last elevated minute): 2026-11-28 01:31 GMT
+Duration: 25 min (25 qualifying minutes)
+Peak PM2.5: 12.0 µg/m³
+Mean PM2.5: garden 8.4 µg/m³, roof 9.8 µg/m³
+Wind: 98° at 3.7 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261128T0053Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 26 Nov 2026 01:24 GMT – 28 Nov 2026 00:48 GMT, peak 55.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261126T0124Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261126T0124Z" rel="alternate" type="text/html"/>
+    <published>2026-11-26T01:24:00Z</published>
+    <updated>2026-11-28T00:48:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-26 01:24 GMT (UK local)
+End (last elevated minute): 2026-11-28 00:48 GMT
+Duration: 47 h 16 min (2836 qualifying minutes)
+Peak PM2.5: 55.0 µg/m³
+Mean PM2.5: garden 23.7 µg/m³, roof 28.8 µg/m³
+Wind: 85° at 4.9 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261126T0124Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 26 Nov 2026 01:00–01:18 GMT, peak 12.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261126T0100Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261126T0100Z" rel="alternate" type="text/html"/>
+    <published>2026-11-26T01:00:00Z</published>
+    <updated>2026-11-26T01:18:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-26 01:00 GMT (UK local)
+End (last elevated minute): 2026-11-26 01:18 GMT
+Duration: 12 min (12 qualifying minutes)
+Peak PM2.5: 12.0 µg/m³
+Mean PM2.5: garden 9.2 µg/m³, roof 9.3 µg/m³
+Wind: 33° at 4.5 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261126T0100Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 24 Nov 2026 14:37 GMT – 25 Nov 2026 03:12 GMT, peak 32.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261124T1437Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261124T1437Z" rel="alternate" type="text/html"/>
+    <published>2026-11-24T14:37:00Z</published>
+    <updated>2026-11-25T03:12:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-24 14:37 GMT (UK local)
+End (last elevated minute): 2026-11-25 03:12 GMT
+Duration: 11 h 39 min (699 qualifying minutes)
+Peak PM2.5: 32.0 µg/m³
+Mean PM2.5: garden 15.1 µg/m³, roof 19.2 µg/m³
+Wind: 96° at 9.1 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261124T1437Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 24 Nov 2026 14:23–14:32 GMT, peak 12.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261124T1423Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261124T1423Z" rel="alternate" type="text/html"/>
+    <published>2026-11-24T14:23:00Z</published>
+    <updated>2026-11-24T14:32:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-24 14:23 GMT (UK local)
+End (last elevated minute): 2026-11-24 14:32 GMT
+Duration: 6 min (6 qualifying minutes)
+Peak PM2.5: 12.0 µg/m³
+Mean PM2.5: garden 8.2 µg/m³, roof 9.7 µg/m³
+Wind: 141° at 9.7 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261124T1423Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 24 Nov 2026 14:01–14:12 GMT, peak 12.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261124T1401Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261124T1401Z" rel="alternate" type="text/html"/>
+    <published>2026-11-24T14:01:00Z</published>
+    <updated>2026-11-24T14:12:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-24 14:01 GMT (UK local)
+End (last elevated minute): 2026-11-24 14:12 GMT
+Duration: 8 min (8 qualifying minutes)
+Peak PM2.5: 12.0 µg/m³
+Mean PM2.5: garden 8.6 µg/m³, roof 9.5 µg/m³
+Wind: 125° at 10.7 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261124T1401Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 24 Nov 2026 13:37–13:56 GMT, peak 13.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261124T1337Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261124T1337Z" rel="alternate" type="text/html"/>
+    <published>2026-11-24T13:37:00Z</published>
+    <updated>2026-11-24T13:56:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-24 13:37 GMT (UK local)
+End (last elevated minute): 2026-11-24 13:56 GMT
+Duration: 10 min (10 qualifying minutes)
+Peak PM2.5: 13.0 µg/m³
+Mean PM2.5: garden 8.3 µg/m³, roof 9.4 µg/m³
+Wind: 129° at 13.9 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261124T1337Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 24 Nov 2026 12:54–13:03 GMT, peak 11.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261124T1254Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261124T1254Z" rel="alternate" type="text/html"/>
+    <published>2026-11-24T12:54:00Z</published>
+    <updated>2026-11-24T13:03:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-24 12:54 GMT (UK local)
+End (last elevated minute): 2026-11-24 13:03 GMT
+Duration: 5 min (5 qualifying minutes)
+Peak PM2.5: 11.0 µg/m³
+Mean PM2.5: garden 9.2 µg/m³, roof 9.6 µg/m³
+Wind: 140° at 13.7 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261124T1254Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 24 Nov 2026 12:04–12:17 GMT, peak 12.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261124T1204Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261124T1204Z" rel="alternate" type="text/html"/>
+    <published>2026-11-24T12:04:00Z</published>
+    <updated>2026-11-24T12:17:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-24 12:04 GMT (UK local)
+End (last elevated minute): 2026-11-24 12:17 GMT
+Duration: 7 min (7 qualifying minutes)
+Peak PM2.5: 12.0 µg/m³
+Mean PM2.5: garden 8.0 µg/m³, roof 10.1 µg/m³
+Wind: 119° at 12.2 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261124T1204Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 24 Nov 2026 09:39–09:49 GMT, peak 10.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261124T0939Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261124T0939Z" rel="alternate" type="text/html"/>
+    <published>2026-11-24T09:39:00Z</published>
+    <updated>2026-11-24T09:49:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-24 09:39 GMT (UK local)
+End (last elevated minute): 2026-11-24 09:49 GMT
+Duration: 7 min (7 qualifying minutes)
+Peak PM2.5: 10.0 µg/m³
+Mean PM2.5: garden 8.7 µg/m³, roof 8.6 µg/m³
+Wind: 128° at 8.1 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261124T0939Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 23 Nov 2026 23:57 GMT – 24 Nov 2026 09:34 GMT, peak 18.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261123T2357Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261123T2357Z" rel="alternate" type="text/html"/>
+    <published>2026-11-23T23:57:00Z</published>
+    <updated>2026-11-24T09:34:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-23 23:57 GMT (UK local)
+End (last elevated minute): 2026-11-24 09:34 GMT
+Duration: 8 h 47 min (527 qualifying minutes)
+Peak PM2.5: 18.0 µg/m³
+Mean PM2.5: garden 10.1 µg/m³, roof 11.9 µg/m³
+Wind: 100° at 7.8 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261123T2357Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 23 Nov 2026 23:46–23:51 GMT, peak 11.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261123T2346Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261123T2346Z" rel="alternate" type="text/html"/>
+    <published>2026-11-23T23:46:00Z</published>
+    <updated>2026-11-23T23:51:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-23 23:46 GMT (UK local)
+End (last elevated minute): 2026-11-23 23:51 GMT
+Duration: 6 min (6 qualifying minutes)
+Peak PM2.5: 11.0 µg/m³
+Mean PM2.5: garden 9.2 µg/m³, roof 10.2 µg/m³
+Wind: 52° at 6.4 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261123T2346Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 23 Nov 2026 23:04–23:17 GMT, peak 11.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261123T2304Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261123T2304Z" rel="alternate" type="text/html"/>
+    <published>2026-11-23T23:04:00Z</published>
+    <updated>2026-11-23T23:17:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-23 23:04 GMT (UK local)
+End (last elevated minute): 2026-11-23 23:17 GMT
+Duration: 7 min (7 qualifying minutes)
+Peak PM2.5: 11.0 µg/m³
+Mean PM2.5: garden 9.3 µg/m³, roof 8.0 µg/m³
+Wind: 100° at 8.6 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261123T2304Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 23 Nov 2026 22:27–22:47 GMT, peak 11.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261123T2227Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261123T2227Z" rel="alternate" type="text/html"/>
+    <published>2026-11-23T22:27:00Z</published>
+    <updated>2026-11-23T22:47:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-23 22:27 GMT (UK local)
+End (last elevated minute): 2026-11-23 22:47 GMT
+Duration: 14 min (14 qualifying minutes)
+Peak PM2.5: 11.0 µg/m³
+Mean PM2.5: garden 9.3 µg/m³, roof 9.4 µg/m³
+Wind: 100° at 8.1 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261123T2227Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 23 Nov 2026 21:51–22:21 GMT, peak 12.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261123T2151Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261123T2151Z" rel="alternate" type="text/html"/>
+    <published>2026-11-23T21:51:00Z</published>
+    <updated>2026-11-23T22:21:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-23 21:51 GMT (UK local)
+End (last elevated minute): 2026-11-23 22:21 GMT
+Duration: 23 min (23 qualifying minutes)
+Peak PM2.5: 12.0 µg/m³
+Mean PM2.5: garden 9.3 µg/m³, roof 9.7 µg/m³
+Wind: 106° at 8.0 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261123T2151Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 23 Nov 2026 21:22–21:45 GMT, peak 14.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261123T2122Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261123T2122Z" rel="alternate" type="text/html"/>
+    <published>2026-11-23T21:22:00Z</published>
+    <updated>2026-11-23T21:45:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-23 21:22 GMT (UK local)
+End (last elevated minute): 2026-11-23 21:45 GMT
+Duration: 18 min (18 qualifying minutes)
+Peak PM2.5: 14.0 µg/m³
+Mean PM2.5: garden 9.6 µg/m³, roof 11.0 µg/m³
+Wind: 111° at 7.4 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261123T2122Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 23 Nov 2026 02:07–02:13 GMT, peak 11.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261123T0207Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261123T0207Z" rel="alternate" type="text/html"/>
+    <published>2026-11-23T02:07:00Z</published>
+    <updated>2026-11-23T02:13:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-23 02:07 GMT (UK local)
+End (last elevated minute): 2026-11-23 02:13 GMT
+Duration: 5 min (5 qualifying minutes)
+Peak PM2.5: 11.0 µg/m³
+Mean PM2.5: garden 9.4 µg/m³, roof 8.4 µg/m³
+Wind: 76° at 8.3 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261123T0207Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 22 Nov 2026 09:04 GMT – 23 Nov 2026 02:01 GMT, peak 30.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261122T0904Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261122T0904Z" rel="alternate" type="text/html"/>
+    <published>2026-11-22T09:04:00Z</published>
+    <updated>2026-11-23T02:01:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-22 09:04 GMT (UK local)
+End (last elevated minute): 2026-11-23 02:01 GMT
+Duration: 16 h 27 min (987 qualifying minutes)
+Peak PM2.5: 30.0 µg/m³
+Mean PM2.5: garden 14.1 µg/m³, roof 16.9 µg/m³
+Wind: 81° at 6.5 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261122T0904Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 21 Nov 2026 19:50 GMT – 22 Nov 2026 08:59 GMT, peak 34.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261121T1950Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261121T1950Z" rel="alternate" type="text/html"/>
+    <published>2026-11-21T19:50:00Z</published>
+    <updated>2026-11-22T08:59:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-21 19:50 GMT (UK local)
+End (last elevated minute): 2026-11-22 08:59 GMT
+Duration: 13 h 09 min (789 qualifying minutes)
+Peak PM2.5: 34.0 µg/m³
+Mean PM2.5: garden 18.4 µg/m³, roof 21.5 µg/m³
+Wind: 92° at 12.5 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261121T1950Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 20 Nov 2026 15:02–16:25 GMT, peak 13.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261120T1502Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261120T1502Z" rel="alternate" type="text/html"/>
+    <published>2026-11-20T15:02:00Z</published>
+    <updated>2026-11-20T16:25:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-20 15:02 GMT (UK local)
+End (last elevated minute): 2026-11-20 16:25 GMT
+Duration: 59 min (59 qualifying minutes)
+Peak PM2.5: 13.0 µg/m³
+Mean PM2.5: garden 9.1 µg/m³, roof 9.8 µg/m³
+Wind: 46° at 3.7 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261120T1502Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 19 Nov 2026 23:03 GMT – 20 Nov 2026 00:08 GMT, peak 13.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261119T2303Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261119T2303Z" rel="alternate" type="text/html"/>
+    <published>2026-11-19T23:03:00Z</published>
+    <updated>2026-11-20T00:08:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-19 23:03 GMT (UK local)
+End (last elevated minute): 2026-11-20 00:08 GMT
+Duration: 38 min (38 qualifying minutes)
+Peak PM2.5: 13.0 µg/m³
+Mean PM2.5: garden 8.8 µg/m³, roof 9.6 µg/m³
+Wind: 92° at 4.2 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261119T2303Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 19 Nov 2026 22:38–22:54 GMT, peak 13.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261119T2238Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261119T2238Z" rel="alternate" type="text/html"/>
+    <published>2026-11-19T22:38:00Z</published>
+    <updated>2026-11-19T22:54:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-19 22:38 GMT (UK local)
+End (last elevated minute): 2026-11-19 22:54 GMT
+Duration: 13 min (13 qualifying minutes)
+Peak PM2.5: 13.0 µg/m³
+Mean PM2.5: garden 8.5 µg/m³, roof 9.8 µg/m³
+Wind: 115° at 4.0 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261119T2238Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 19 Nov 2026 21:51–22:33 GMT, peak 13.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261119T2151Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261119T2151Z" rel="alternate" type="text/html"/>
+    <published>2026-11-19T21:51:00Z</published>
+    <updated>2026-11-19T22:33:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-19 21:51 GMT (UK local)
+End (last elevated minute): 2026-11-19 22:33 GMT
+Duration: 28 min (28 qualifying minutes)
+Peak PM2.5: 13.0 µg/m³
+Mean PM2.5: garden 9.4 µg/m³, roof 9.6 µg/m³
+Wind: 100° at 3.3 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261119T2151Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 19 Nov 2026 21:02–21:46 GMT, peak 15.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261119T2102Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261119T2102Z" rel="alternate" type="text/html"/>
+    <published>2026-11-19T21:02:00Z</published>
+    <updated>2026-11-19T21:46:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-19 21:02 GMT (UK local)
+End (last elevated minute): 2026-11-19 21:46 GMT
+Duration: 34 min (34 qualifying minutes)
+Peak PM2.5: 15.0 µg/m³
+Mean PM2.5: garden 9.0 µg/m³, roof 10.6 µg/m³
+Wind: 90° at 4.3 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261119T2102Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 19 Nov 2026 20:31–20:56 GMT, peak 14.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261119T2031Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261119T2031Z" rel="alternate" type="text/html"/>
+    <published>2026-11-19T20:31:00Z</published>
+    <updated>2026-11-19T20:56:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-19 20:31 GMT (UK local)
+End (last elevated minute): 2026-11-19 20:56 GMT
+Duration: 15 min (15 qualifying minutes)
+Peak PM2.5: 14.0 µg/m³
+Mean PM2.5: garden 8.5 µg/m³, roof 9.9 µg/m³
+Wind: 79° at 4.6 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261119T2031Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 19 Nov 2026 17:57–18:16 GMT, peak 19.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261119T1757Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261119T1757Z" rel="alternate" type="text/html"/>
+    <published>2026-11-19T17:57:00Z</published>
+    <updated>2026-11-19T18:16:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-19 17:57 GMT (UK local)
+End (last elevated minute): 2026-11-19 18:16 GMT
+Duration: 11 min (11 qualifying minutes)
+Peak PM2.5: 19.0 µg/m³
+Mean PM2.5: garden 8.4 µg/m³, roof 13.3 µg/m³
+Wind: 96° at 1.6 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261119T1757Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 19 Nov 2026 13:08–13:18 GMT, peak 36.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261119T1308Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261119T1308Z" rel="alternate" type="text/html"/>
+    <published>2026-11-19T13:08:00Z</published>
+    <updated>2026-11-19T13:18:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2026-11-19 13:08 GMT (UK local)
+End (last elevated minute): 2026-11-19 13:18 GMT
+Duration: 6 min (6 qualifying minutes)
+Peak PM2.5: 36.0 µg/m³
+Mean PM2.5: garden 12.5 µg/m³, roof 16.8 µg/m³
+Wind: 270° at 6.2 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261119T1308Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+</feed>
