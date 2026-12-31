@@ -4,51 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Home — Aber Valley Air</title>
-<style>
-:root { --ink:#1f2328; --muted:#5b636b; --line:#d8dee4; --bg:#f7f8fa; --card:#fff; }
-* { box-sizing: border-box; }
-body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg); line-height:1.55; }
-header { background:var(--card); border-bottom:1px solid var(--line); }
-.wrap { width:min(980px, 92%); margin:0 auto; }
-header .wrap { display:flex; align-items:baseline; justify-content:space-between; gap:1rem; padding:.9rem 0; flex-wrap:wrap; }
-header a { color:inherit; text-decoration:none; }
-h1 { font-size:1.4rem; margin:0; }
-nav a { margin-left:1rem; color:var(--muted); }
-nav a.active { color:var(--ink); font-weight:600; }
-main { padding:1.6rem 0 3rem; }
-h2 { font-size:1.15rem; margin:1.8rem 0 .6rem; }
-h3 { font-size:1rem; margin:1rem 0 .4rem; }
-.card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:1.1rem 1.2rem; margin-bottom:1.2rem; }
-.grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(190px, 1fr)); gap:.9rem; }
-.stat .label { color:var(--muted); font-size:.85rem; }
-.stat .value { font-size:1.5rem; font-weight:650; }
-.stat .unit { color:var(--muted); font-size:.85rem; }
-.chart { width:100%; height:auto; display:block; }
-.grid line { stroke:var(--line); stroke-width:1; }
-.guide { stroke:#8a6d3b; stroke-width:1.2; stroke-dasharray:4 3; }
-.guide-label { fill:#8a6d3b; font-size:10px; }
-.axis { fill:var(--muted); font-size:11px; }
-.legend { fill:var(--ink); font-size:12px; }
-table { width:100%; border-collapse:collapse; font-size:.92rem; }
-th, td { text-align:left; padding:.45rem .5rem; border-bottom:1px solid var(--line); }
-th { color:var(--muted); font-weight:600; }
-.muted { color:var(--muted); }
-.notice { background:#fff4ce; border:1px solid #f0d58c; border-radius:8px; padding:.7rem .9rem; font-size:.9rem; }
-footer { border-top:1px solid var(--line); padding:1.2rem 0; color:var(--muted); font-size:.88rem; }
-a { color:#1a5fb4; }
-</style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header><div class="wrap">
   <h1><a href="index.html">Aber Valley Air</a></h1>
   <nav>
-    <a href="index.html" class="active">Now</a>
+    <a href="index.html" class="active" aria-current="page">Now</a>
     <a href="history.html">History</a>
     <a href="method.html">Method</a>
     <a href="data.html">Data</a>
-  </nav>
+    </nav>
 </div></header>
-<main><div class="wrap">
+<main id="main"><div class="wrap">
 
 <h2>Now</h2>
 <div class="grid"><div class="card stat">
@@ -62,34 +31,36 @@ a { color:#1a5fb4; }
         </div>
   <div class="card stat">
     <div class="label">Wind</div>
-    <div class="value">25.7 <span class="unit">m/s</span></div>
-    <div class="muted">from 269° · nearest OpenWeather station</div>
+    <div class="value">16.1 <span class="unit">m/s</span></div>
+    <div class="muted">from 258° · nearest OpenWeather station</div>
   </div>
 </div>
 
 <div class="card">
   <h3>PM2.5 today</h3>
-  <svg viewBox="0 0 920 260" role="img" class="chart">
+  <div class="chart-wrap"><svg viewBox="0 0 920 260" role="img" class="chart" aria-labelledby="today-pm25-title today-pm25-desc">
+<title id="today-pm25-title">PM2.5 today in Abertridwr</title>
+<desc id="today-pm25-desc">Five-minute mean PM2.5 in µg/m³ for the garden and roof sensors on 2026-12-31 (UK local time). Gaps are missing data.</desc>
 <line x1="44" y1="232.0" x2="908" y2="232.0" class="grid"/>
 <text x="38" y="236.0" class="axis" text-anchor="end">0</text>
 <line x1="44" y1="122.0" x2="908" y2="122.0" class="grid"/>
 <text x="38" y="126.0" class="axis" text-anchor="end">12</text>
 <line x1="44" y1="12.0" x2="908" y2="12.0" class="grid"/>
 <text x="38" y="16.0" class="axis" text-anchor="end">24</text>
-<text x="44.0" y="252" class="axis" text-anchor="middle">00:00</text>
+<text x="44.0" y="252" class="axis" text-anchor="start">00:00</text>
 <text x="260.0" y="252" class="axis" text-anchor="middle">06:00</text>
 <text x="476.0" y="252" class="axis" text-anchor="middle">12:00</text>
 <text x="692.0" y="252" class="axis" text-anchor="middle">18:00</text>
-<text x="908.0" y="252" class="axis" text-anchor="middle">24:00</text>
-<polyline points="44.0,195.3 47.0,232.0 50.0,232.0 53.0,177.0 56.0,232.0 59.1,213.7 62.1,232.0 65.1,232.0 68.1,232.0 71.1,232.0 74.1,232.0 77.1,232.0 80.1,232.0 83.1,232.0 86.1,232.0 89.2,232.0 92.2,232.0 95.2,232.0 98.2,232.0 101.2,232.0 104.2,232.0 107.2,232.0 110.2,232.0 113.2,232.0 116.3,232.0 119.3,232.0 122.3,232.0 125.3,232.0 128.3,232.0 131.3,232.0 134.3,232.0 137.3,232.0 140.3,232.0 143.3,232.0 146.4,232.0 149.4,232.0 152.4,232.0 155.4,232.0 158.4,232.0 161.4,232.0 164.4,232.0 167.4,232.0 170.4,232.0 173.4,232.0 176.5,232.0 179.5,232.0 182.5,232.0 185.5,232.0 188.5,232.0 191.5,232.0 194.5,232.0 197.5,232.0 200.5,232.0 203.6,232.0 206.6,232.0 209.6,232.0 212.6,232.0 215.6,232.0 218.6,232.0 221.6,232.0 224.6,232.0 227.6,232.0 230.6,232.0 233.7,232.0 236.7,232.0 239.7,232.0 242.7,232.0 245.7,232.0 248.7,232.0 251.7,232.0 254.7,232.0 257.7,232.0 260.8,232.0 263.8,232.0 266.8,232.0 269.8,232.0 272.8,232.0 275.8,232.0 278.8,232.0" fill="none" stroke="#b3261e" stroke-width="2"/>
-<polyline points="284.8,232.0 287.8,232.0 290.9,232.0 293.9,232.0 296.9,232.0 299.9,232.0 302.9,232.0 305.9,232.0 308.9,232.0 311.9,232.0 314.9,232.0 318.0,232.0 321.0,232.0 324.0,232.0 327.0,232.0 330.0,232.0 333.0,232.0 336.0,232.0 339.0,232.0 342.0,232.0 345.0,232.0 348.1,232.0 351.1,232.0 354.1,232.0 357.1,232.0 360.1,232.0 363.1,232.0 366.1,232.0 369.1,232.0" fill="none" stroke="#b3261e" stroke-width="2"/>
-<polyline points="44.0,232.0 47.0,232.0 50.0,232.0 53.0,232.0 56.0,232.0 59.1,232.0 62.1,232.0 65.1,232.0 68.1,232.0 71.1,232.0 74.1,232.0 77.1,232.0 80.1,232.0 83.1,232.0 86.1,232.0 89.2,232.0 92.2,232.0 95.2,232.0 98.2,222.8 101.2,232.0 104.2,12.0 107.2,232.0 110.2,232.0 113.2,232.0 116.3,232.0 119.3,232.0 122.3,232.0 125.3,232.0 128.3,232.0 131.3,232.0 134.3,232.0 137.3,232.0 140.3,232.0 143.3,232.0 146.4,232.0 149.4,232.0 152.4,232.0 155.4,232.0 158.4,232.0 161.4,232.0 164.4,232.0 167.4,232.0 170.4,232.0 173.4,232.0 176.5,232.0 179.5,232.0 182.5,232.0 185.5,232.0 188.5,232.0 191.5,232.0 194.5,232.0 197.5,232.0 200.5,232.0 203.6,232.0 206.6,232.0 209.6,232.0 212.6,232.0 215.6,232.0 218.6,232.0 221.6,232.0 224.6,232.0 227.6,232.0 230.6,232.0 233.7,232.0 236.7,232.0 239.7,232.0 242.7,232.0 245.7,232.0 248.7,232.0 251.7,232.0 254.7,232.0 257.7,232.0 260.8,232.0 263.8,232.0 266.8,232.0 269.8,232.0 272.8,232.0 275.8,232.0 278.8,232.0 281.8,232.0 284.8,232.0 287.8,232.0 290.9,232.0 293.9,232.0 296.9,232.0 299.9,232.0 302.9,232.0 305.9,232.0 308.9,232.0 311.9,232.0 314.9,232.0 318.0,232.0 321.0,232.0 324.0,232.0 327.0,232.0 330.0,232.0 333.0,232.0 336.0,232.0 339.0,232.0 342.0,232.0 345.0,232.0 348.1,232.0 351.1,232.0 354.1,232.0 357.1,232.0 360.1,232.0 363.1,232.0 366.1,232.0" fill="none" stroke="#1a73e8" stroke-width="2"/>
-<rect x="44" y="12" width="12" height="12" fill="#b3261e"/>
-<text x="60" y="22" class="legend">Garden</text>
-<rect x="134" y="12" width="12" height="12" fill="#1a73e8"/>
-<text x="150" y="22" class="legend">Roof</text>
-</svg>
-  <p class="muted">Five-minute means. A gap is missing data, not clean air.
+<text x="908.0" y="252" class="axis" text-anchor="end">24:00</text>
+<polyline points="44.0,195.3 47.0,232.0 50.0,232.0 53.0,177.0 56.0,232.0 59.1,213.7 62.1,232.0 65.1,232.0 68.1,232.0 71.1,232.0 74.1,232.0 77.1,232.0 80.1,232.0 83.1,232.0 86.1,232.0 89.2,232.0 92.2,232.0 95.2,232.0 98.2,232.0 101.2,232.0 104.2,232.0 107.2,232.0 110.2,232.0 113.2,232.0 116.3,232.0 119.3,232.0 122.3,232.0 125.3,232.0 128.3,232.0 131.3,232.0 134.3,232.0 137.3,232.0 140.3,232.0 143.3,232.0 146.4,232.0 149.4,232.0 152.4,232.0 155.4,232.0 158.4,232.0 161.4,232.0 164.4,232.0 167.4,232.0 170.4,232.0 173.4,232.0 176.5,232.0 179.5,232.0 182.5,232.0 185.5,232.0 188.5,232.0 191.5,232.0 194.5,232.0 197.5,232.0 200.5,232.0 203.6,232.0 206.6,232.0 209.6,232.0 212.6,232.0 215.6,232.0 218.6,232.0 221.6,232.0 224.6,232.0 227.6,232.0 230.6,232.0 233.7,232.0 236.7,232.0 239.7,232.0 242.7,232.0 245.7,232.0 248.7,232.0 251.7,232.0 254.7,232.0 257.7,232.0 260.8,232.0 263.8,232.0 266.8,232.0 269.8,232.0 272.8,232.0 275.8,232.0 278.8,232.0" class="series series-garden"/>
+<polyline points="284.8,232.0 287.8,232.0 290.9,232.0 293.9,232.0 296.9,232.0 299.9,232.0 302.9,232.0 305.9,232.0 308.9,232.0 311.9,232.0 314.9,232.0 318.0,232.0 321.0,232.0 324.0,232.0 327.0,232.0 330.0,232.0 333.0,232.0 336.0,232.0 339.0,232.0 342.0,232.0 345.0,232.0 348.1,232.0 351.1,232.0 354.1,232.0 357.1,232.0 360.1,232.0 363.1,232.0 366.1,232.0 369.1,232.0 372.1,232.0 375.1,232.0 378.2,232.0 381.2,232.0 384.2,232.0 387.2,232.0 390.2,232.0 393.2,232.0 396.2,232.0 399.2,232.0 402.2,232.0 405.3,232.0 408.3,232.0 411.3,232.0 414.3,232.0 417.3,232.0 420.3,232.0 423.3,232.0 426.3,232.0 429.3,232.0 432.3,232.0 435.4,232.0 438.4,232.0 441.4,232.0 444.4,232.0 447.4,232.0 450.4,232.0 453.4,232.0 456.4,232.0 459.4,232.0 462.5,232.0 465.5,232.0 468.5,232.0 471.5,232.0 474.5,232.0" class="series series-garden"/>
+<polyline points="44.0,232.0 47.0,232.0 50.0,232.0 53.0,232.0 56.0,232.0 59.1,232.0 62.1,232.0 65.1,232.0 68.1,232.0 71.1,232.0 74.1,232.0 77.1,232.0 80.1,232.0 83.1,232.0 86.1,232.0 89.2,232.0 92.2,232.0 95.2,232.0 98.2,222.8 101.2,232.0 104.2,12.0 107.2,232.0 110.2,232.0 113.2,232.0 116.3,232.0 119.3,232.0 122.3,232.0 125.3,232.0 128.3,232.0 131.3,232.0 134.3,232.0 137.3,232.0 140.3,232.0 143.3,232.0 146.4,232.0 149.4,232.0 152.4,232.0 155.4,232.0 158.4,232.0 161.4,232.0 164.4,232.0 167.4,232.0 170.4,232.0 173.4,232.0 176.5,232.0 179.5,232.0 182.5,232.0 185.5,232.0 188.5,232.0 191.5,232.0 194.5,232.0 197.5,232.0 200.5,232.0 203.6,232.0 206.6,232.0 209.6,232.0 212.6,232.0 215.6,232.0 218.6,232.0 221.6,232.0 224.6,232.0 227.6,232.0 230.6,232.0 233.7,232.0 236.7,232.0 239.7,232.0 242.7,232.0 245.7,232.0 248.7,232.0 251.7,232.0 254.7,232.0 257.7,232.0 260.8,232.0 263.8,232.0 266.8,232.0 269.8,232.0 272.8,232.0 275.8,232.0 278.8,232.0 281.8,232.0 284.8,232.0 287.8,232.0 290.9,232.0 293.9,232.0 296.9,232.0 299.9,232.0 302.9,232.0 305.9,232.0 308.9,232.0 311.9,232.0 314.9,232.0 318.0,232.0 321.0,232.0 324.0,232.0 327.0,232.0 330.0,232.0 333.0,232.0 336.0,232.0 339.0,232.0 342.0,232.0 345.0,232.0 348.1,232.0 351.1,232.0 354.1,232.0 357.1,232.0 360.1,232.0 363.1,232.0 366.1,232.0 369.1,232.0 372.1,232.0 375.1,232.0 378.2,232.0 381.2,232.0 384.2,232.0 387.2,232.0 390.2,232.0 393.2,232.0 396.2,232.0 399.2,232.0 402.2,232.0 405.3,232.0 408.3,232.0 411.3,232.0 414.3,232.0 417.3,232.0 420.3,232.0 423.3,232.0 426.3,232.0 429.3,213.7 432.3,232.0 435.4,232.0 438.4,232.0 441.4,232.0 444.4,232.0 447.4,232.0 450.4,232.0 453.4,232.0 456.4,232.0 459.4,232.0 462.5,232.0 465.5,232.0 468.5,232.0 471.5,232.0 474.5,232.0" class="series series-roof"/>
+<line x1="44" y1="18" x2="62" y2="18" class="series series-garden"/>
+<text x="68" y="22" class="legend">Garden</text>
+<line x1="144" y1="18" x2="162" y2="18" class="series series-roof"/>
+<text x="168" y="22" class="legend">Roof</text>
+</svg></div><details class="chart-data"><summary>View chart data as table</summary><div class="table-wrap"><table><caption>PM2.5 today, 2026-12-31 (UK local time)</caption><thead><tr><th scope="col">Time (UK local)</th><th scope="col">Garden µg/m³</th><th scope="col">Roof µg/m³</th></tr></thead><tbody><tr><td>00:00</td><td>4.0</td><td>0.0</td></tr><tr><td>00:05</td><td>0.0</td><td>0.0</td></tr><tr><td>00:10</td><td>0.0</td><td>0.0</td></tr><tr><td>00:15</td><td>6.0</td><td>0.0</td></tr><tr><td>00:20</td><td>0.0</td><td>0.0</td></tr><tr><td>00:25</td><td>2.0</td><td>0.0</td></tr><tr><td>00:30</td><td>0.0</td><td>0.0</td></tr><tr><td>00:35</td><td>0.0</td><td>0.0</td></tr><tr><td>00:40</td><td>0.0</td><td>0.0</td></tr><tr><td>00:45</td><td>0.0</td><td>0.0</td></tr><tr><td>00:50</td><td>0.0</td><td>0.0</td></tr><tr><td>00:55</td><td>0.0</td><td>0.0</td></tr><tr><td>01:00</td><td>0.0</td><td>0.0</td></tr><tr><td>01:05</td><td>0.0</td><td>0.0</td></tr><tr><td>01:10</td><td>0.0</td><td>0.0</td></tr><tr><td>01:15</td><td>0.0</td><td>0.0</td></tr><tr><td>01:20</td><td>0.0</td><td>0.0</td></tr><tr><td>01:25</td><td>0.0</td><td>0.0</td></tr><tr><td>01:30</td><td>0.0</td><td>1.0</td></tr><tr><td>01:35</td><td>0.0</td><td>0.0</td></tr><tr><td>01:40</td><td>0.0</td><td>24.0</td></tr><tr><td>01:45</td><td>0.0</td><td>0.0</td></tr><tr><td>01:50</td><td>0.0</td><td>0.0</td></tr><tr><td>01:55</td><td>0.0</td><td>0.0</td></tr><tr><td>02:00</td><td>0.0</td><td>0.0</td></tr><tr><td>02:05</td><td>0.0</td><td>0.0</td></tr><tr><td>02:10</td><td>0.0</td><td>0.0</td></tr><tr><td>02:15</td><td>0.0</td><td>0.0</td></tr><tr><td>02:20</td><td>0.0</td><td>0.0</td></tr><tr><td>02:25</td><td>0.0</td><td>0.0</td></tr><tr><td>02:30</td><td>0.0</td><td>0.0</td></tr><tr><td>02:35</td><td>0.0</td><td>0.0</td></tr><tr><td>02:40</td><td>0.0</td><td>0.0</td></tr><tr><td>02:45</td><td>0.0</td><td>0.0</td></tr><tr><td>02:50</td><td>0.0</td><td>0.0</td></tr><tr><td>02:55</td><td>0.0</td><td>0.0</td></tr><tr><td>03:00</td><td>0.0</td><td>0.0</td></tr><tr><td>03:05</td><td>0.0</td><td>0.0</td></tr><tr><td>03:10</td><td>0.0</td><td>0.0</td></tr><tr><td>03:15</td><td>0.0</td><td>0.0</td></tr><tr><td>03:20</td><td>0.0</td><td>0.0</td></tr><tr><td>03:25</td><td>0.0</td><td>0.0</td></tr><tr><td>03:30</td><td>0.0</td><td>0.0</td></tr><tr><td>03:35</td><td>0.0</td><td>0.0</td></tr><tr><td>03:40</td><td>0.0</td><td>0.0</td></tr><tr><td>03:45</td><td>0.0</td><td>0.0</td></tr><tr><td>03:50</td><td>0.0</td><td>0.0</td></tr><tr><td>03:55</td><td>0.0</td><td>0.0</td></tr><tr><td>04:00</td><td>0.0</td><td>0.0</td></tr><tr><td>04:05</td><td>0.0</td><td>0.0</td></tr><tr><td>04:10</td><td>0.0</td><td>0.0</td></tr><tr><td>04:15</td><td>0.0</td><td>0.0</td></tr><tr><td>04:20</td><td>0.0</td><td>0.0</td></tr><tr><td>04:25</td><td>0.0</td><td>0.0</td></tr><tr><td>04:30</td><td>0.0</td><td>0.0</td></tr><tr><td>04:35</td><td>0.0</td><td>0.0</td></tr><tr><td>04:40</td><td>0.0</td><td>0.0</td></tr><tr><td>04:45</td><td>0.0</td><td>0.0</td></tr><tr><td>04:50</td><td>0.0</td><td>0.0</td></tr><tr><td>04:55</td><td>0.0</td><td>0.0</td></tr><tr><td>05:00</td><td>0.0</td><td>0.0</td></tr><tr><td>05:05</td><td>0.0</td><td>0.0</td></tr><tr><td>05:10</td><td>0.0</td><td>0.0</td></tr><tr><td>05:15</td><td>0.0</td><td>0.0</td></tr><tr><td>05:20</td><td>0.0</td><td>0.0</td></tr><tr><td>05:25</td><td>0.0</td><td>0.0</td></tr><tr><td>05:30</td><td>0.0</td><td>0.0</td></tr><tr><td>05:35</td><td>0.0</td><td>0.0</td></tr><tr><td>05:40</td><td>0.0</td><td>0.0</td></tr><tr><td>05:45</td><td>0.0</td><td>0.0</td></tr><tr><td>05:50</td><td>0.0</td><td>0.0</td></tr><tr><td>05:55</td><td>0.0</td><td>0.0</td></tr><tr><td>06:00</td><td>0.0</td><td>0.0</td></tr><tr><td>06:05</td><td>0.0</td><td>0.0</td></tr><tr><td>06:10</td><td>0.0</td><td>0.0</td></tr><tr><td>06:15</td><td>0.0</td><td>0.0</td></tr><tr><td>06:20</td><td>0.0</td><td>0.0</td></tr><tr><td>06:25</td><td>0.0</td><td>0.0</td></tr><tr><td>06:30</td><td>0.0</td><td>0.0</td></tr><tr><td>06:35</td><td>—</td><td>0.0</td></tr><tr><td>06:40</td><td>0.0</td><td>0.0</td></tr><tr><td>06:45</td><td>0.0</td><td>0.0</td></tr><tr><td>06:50</td><td>0.0</td><td>0.0</td></tr><tr><td>06:55</td><td>0.0</td><td>0.0</td></tr><tr><td>07:00</td><td>0.0</td><td>0.0</td></tr><tr><td>07:05</td><td>0.0</td><td>0.0</td></tr><tr><td>07:10</td><td>0.0</td><td>0.0</td></tr><tr><td>07:15</td><td>0.0</td><td>0.0</td></tr><tr><td>07:20</td><td>0.0</td><td>0.0</td></tr><tr><td>07:25</td><td>0.0</td><td>0.0</td></tr><tr><td>07:30</td><td>0.0</td><td>0.0</td></tr><tr><td>07:35</td><td>0.0</td><td>0.0</td></tr><tr><td>07:40</td><td>0.0</td><td>0.0</td></tr><tr><td>07:45</td><td>0.0</td><td>0.0</td></tr><tr><td>07:50</td><td>0.0</td><td>0.0</td></tr><tr><td>07:55</td><td>0.0</td><td>0.0</td></tr><tr><td>08:00</td><td>0.0</td><td>0.0</td></tr><tr><td>08:05</td><td>0.0</td><td>0.0</td></tr><tr><td>08:10</td><td>0.0</td><td>0.0</td></tr><tr><td>08:15</td><td>0.0</td><td>0.0</td></tr><tr><td>08:20</td><td>0.0</td><td>0.0</td></tr><tr><td>08:25</td><td>0.0</td><td>0.0</td></tr><tr><td>08:30</td><td>0.0</td><td>0.0</td></tr><tr><td>08:35</td><td>0.0</td><td>0.0</td></tr><tr><td>08:40</td><td>0.0</td><td>0.0</td></tr><tr><td>08:45</td><td>0.0</td><td>0.0</td></tr><tr><td>08:50</td><td>0.0</td><td>0.0</td></tr><tr><td>08:55</td><td>0.0</td><td>0.0</td></tr><tr><td>09:00</td><td>0.0</td><td>0.0</td></tr><tr><td>09:05</td><td>0.0</td><td>0.0</td></tr><tr><td>09:10</td><td>0.0</td><td>0.0</td></tr><tr><td>09:15</td><td>0.0</td><td>0.0</td></tr><tr><td>09:20</td><td>0.0</td><td>0.0</td></tr><tr><td>09:25</td><td>0.0</td><td>0.0</td></tr><tr><td>09:30</td><td>0.0</td><td>0.0</td></tr><tr><td>09:35</td><td>0.0</td><td>0.0</td></tr><tr><td>09:40</td><td>0.0</td><td>0.0</td></tr><tr><td>09:45</td><td>0.0</td><td>0.0</td></tr><tr><td>09:50</td><td>0.0</td><td>0.0</td></tr><tr><td>09:55</td><td>0.0</td><td>0.0</td></tr><tr><td>10:00</td><td>0.0</td><td>0.0</td></tr><tr><td>10:05</td><td>0.0</td><td>0.0</td></tr><tr><td>10:10</td><td>0.0</td><td>0.0</td></tr><tr><td>10:15</td><td>0.0</td><td>0.0</td></tr><tr><td>10:20</td><td>0.0</td><td>0.0</td></tr><tr><td>10:25</td><td>0.0</td><td>0.0</td></tr><tr><td>10:30</td><td>0.0</td><td>0.0</td></tr><tr><td>10:35</td><td>0.0</td><td>0.0</td></tr><tr><td>10:40</td><td>0.0</td><td>2.0</td></tr><tr><td>10:45</td><td>0.0</td><td>0.0</td></tr><tr><td>10:50</td><td>0.0</td><td>0.0</td></tr><tr><td>10:55</td><td>0.0</td><td>0.0</td></tr><tr><td>11:00</td><td>0.0</td><td>0.0</td></tr><tr><td>11:05</td><td>0.0</td><td>0.0</td></tr><tr><td>11:10</td><td>0.0</td><td>0.0</td></tr><tr><td>11:15</td><td>0.0</td><td>0.0</td></tr><tr><td>11:20</td><td>0.0</td><td>0.0</td></tr><tr><td>11:25</td><td>0.0</td><td>0.0</td></tr><tr><td>11:30</td><td>0.0</td><td>0.0</td></tr><tr><td>11:35</td><td>0.0</td><td>0.0</td></tr><tr><td>11:40</td><td>0.0</td><td>0.0</td></tr><tr><td>11:45</td><td>0.0</td><td>0.0</td></tr><tr><td>11:50</td><td>0.0</td><td>0.0</td></tr><tr><td>11:55</td><td>0.0</td><td>0.0</td></tr></tbody></table></div></details>
+  <p class="muted">Five-minute means, UK local time (Europe/London). A gap is missing data, not clean air.
   The garden unit sits lower than the roof; the pair shows a vertical gradient.</p>
 </div>
 
@@ -99,8 +70,9 @@ units rise together.</div>
 
 </div></main>
 <footer><div class="wrap">
-Indicative monitoring from two low-cost Enviro+ sensors in Abertridwr. Not regulatory data.
-Data <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+<p>Indicative monitoring from two low-cost Enviro+ sensors in Abertridwr. Not regulatory data.
+Data <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+<p class="generated">Generated <time datetime="2026-12-31T12:21:57Z">2026-12-31 12:21 GMT</time></p>
 </div></footer>
 </body>
 </html>
