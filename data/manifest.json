@@ -1,0 +1,415 @@
+{
+  "files": {
+    "archive/2025-10.csv.gz": {
+      "bytes": 11269,
+      "columns": [
+        "station",
+        "source",
+        "timestamp",
+        "pm25",
+        "pm10",
+        "temp",
+        "wind_dir",
+        "wind_sp"
+      ],
+      "description": "Monthly full-resolution readings by UK local month",
+      "format": "csv.gz",
+      "month": "2025-10",
+      "rows": 2014,
+      "sha256": "67e4f7aa7e7253cf2782bc86380068ae91a13943fbe5f3c530f3c34bfbcffa68"
+    },
+    "archive/2025-11.csv.gz": {
+      "bytes": 36921,
+      "columns": [
+        "station",
+        "source",
+        "timestamp",
+        "pm25",
+        "pm10",
+        "temp",
+        "wind_dir",
+        "wind_sp"
+      ],
+      "description": "Monthly full-resolution readings by UK local month",
+      "format": "csv.gz",
+      "month": "2025-11",
+      "rows": 6963,
+      "sha256": "a5396368fb90080c3ec3379d5ede22aad8ba145330b7977b2bd6e0d45967cdb0"
+    },
+    "archive/2025-12.csv.gz": {
+      "bytes": 46331,
+      "columns": [
+        "station",
+        "source",
+        "timestamp",
+        "pm25",
+        "pm10",
+        "temp",
+        "wind_dir",
+        "wind_sp"
+      ],
+      "description": "Monthly full-resolution readings by UK local month",
+      "format": "csv.gz",
+      "month": "2025-12",
+      "rows": 8831,
+      "sha256": "2d2d4c518e9cafbb1d1b9be7c894664fca18ad7b5a2d6aadadb209f8b84c694b"
+    },
+    "archive/2026-01.csv.gz": {
+      "bytes": 48685,
+      "columns": [
+        "station",
+        "source",
+        "timestamp",
+        "pm25",
+        "pm10",
+        "temp",
+        "wind_dir",
+        "wind_sp"
+      ],
+      "description": "Monthly full-resolution readings by UK local month",
+      "format": "csv.gz",
+      "month": "2026-01",
+      "rows": 8923,
+      "sha256": "0eb4bb86706f395f3638afdd83224825491820e77899fb2f821601971414198d"
+    },
+    "archive/2026-02.csv.gz": {
+      "bytes": 42732,
+      "columns": [
+        "station",
+        "source",
+        "timestamp",
+        "pm25",
+        "pm10",
+        "temp",
+        "wind_dir",
+        "wind_sp"
+      ],
+      "description": "Monthly full-resolution readings by UK local month",
+      "format": "csv.gz",
+      "month": "2026-02",
+      "rows": 7940,
+      "sha256": "edb934b076fb171bf290edaff678b4bb2785c1d3dafa84ea475250b3fe9ef53d"
+    },
+    "archive/2026-03.csv.gz": {
+      "bytes": 52327,
+      "columns": [
+        "station",
+        "source",
+        "timestamp",
+        "pm25",
+        "pm10",
+        "temp",
+        "wind_dir",
+        "wind_sp"
+      ],
+      "description": "Monthly full-resolution readings by UK local month",
+      "format": "csv.gz",
+      "month": "2026-03",
+      "rows": 8926,
+      "sha256": "07d19cf04b2749afb860e56ef461fdc6556e317c744b34c6cb021bba2ab305f5"
+    },
+    "archive/2026-04.csv.gz": {
+      "bytes": 46574,
+      "columns": [
+        "station",
+        "source",
+        "timestamp",
+        "pm25",
+        "pm10",
+        "temp",
+        "wind_dir",
+        "wind_sp"
+      ],
+      "description": "Monthly full-resolution readings by UK local month",
+      "format": "csv.gz",
+      "month": "2026-04",
+      "rows": 8630,
+      "sha256": "ea3ec70281f815c2e4e3c9eb89e5bb7c075255cf7801484c6dec4f16948be542"
+    },
+    "archive/2026-05.csv.gz": {
+      "bytes": 49731,
+      "columns": [
+        "station",
+        "source",
+        "timestamp",
+        "pm25",
+        "pm10",
+        "temp",
+        "wind_dir",
+        "wind_sp"
+      ],
+      "description": "Monthly full-resolution readings by UK local month",
+      "format": "csv.gz",
+      "month": "2026-05",
+      "rows": 8929,
+      "sha256": "d1de4ed2376f4beb5451f8dd5a6694bb88a04223e2b67323bab5973a4e2aa72b"
+    },
+    "archive/2026-06.csv.gz": {
+      "bytes": 46595,
+      "columns": [
+        "station",
+        "source",
+        "timestamp",
+        "pm25",
+        "pm10",
+        "temp",
+        "wind_dir",
+        "wind_sp"
+      ],
+      "description": "Monthly full-resolution readings by UK local month",
+      "format": "csv.gz",
+      "month": "2026-06",
+      "rows": 8637,
+      "sha256": "212cb428b84e344dd9053e4b7fe1633f117f8d0a084d26e8efef5200cbf2d71f"
+    },
+    "archive/2026-07.csv.gz": {
+      "bytes": 69906,
+      "columns": [
+        "station",
+        "source",
+        "timestamp",
+        "pm25",
+        "pm10",
+        "temp",
+        "wind_dir",
+        "wind_sp"
+      ],
+      "description": "Monthly full-resolution readings by UK local month",
+      "format": "csv.gz",
+      "month": "2026-07",
+      "rows": 10754,
+      "sha256": "dd278537a9f2401e3765c5e1016891eb7863f6ff439e704a51442e716365f7cc"
+    },
+    "archive/2026-08.csv.gz": {
+      "bytes": 125661,
+      "columns": [
+        "station",
+        "source",
+        "timestamp",
+        "pm25",
+        "pm10",
+        "temp",
+        "wind_dir",
+        "wind_sp"
+      ],
+      "description": "Monthly full-resolution readings by UK local month",
+      "format": "csv.gz",
+      "month": "2026-08",
+      "rows": 17725,
+      "sha256": "58a05494559c5883355c9de3e953acb5699b2a411476109b6fd04a29d468133b"
+    },
+    "archive/2026-09.csv.gz": {
+      "bytes": 110212,
+      "columns": [
+        "station",
+        "source",
+        "timestamp",
+        "pm25",
+        "pm10",
+        "temp",
+        "wind_dir",
+        "wind_sp"
+      ],
+      "description": "Monthly full-resolution readings by UK local month",
+      "format": "csv.gz",
+      "month": "2026-09",
+      "rows": 17189,
+      "sha256": "f71c7c25bd13f056658c16e5ae488424cb6d79b9b4d0effa8c03e7fb2798487d"
+    },
+    "archive/2026-10.csv.gz": {
+      "bytes": 114062,
+      "columns": [
+        "station",
+        "source",
+        "timestamp",
+        "pm25",
+        "pm10",
+        "temp",
+        "wind_dir",
+        "wind_sp"
+      ],
+      "description": "Monthly full-resolution readings by UK local month",
+      "format": "csv.gz",
+      "month": "2026-10",
+      "rows": 17786,
+      "sha256": "e3fb6052ca7ed6adf38d550b2ab4d87b6ee89e549d529c4a234a978d13febd99"
+    },
+    "archive/2026-11.csv.gz": {
+      "bytes": 356912,
+      "columns": [
+        "station",
+        "source",
+        "timestamp",
+        "pm25",
+        "pm10",
+        "temp",
+        "wind_dir",
+        "wind_sp"
+      ],
+      "description": "Monthly full-resolution readings by UK local month",
+      "format": "csv.gz",
+      "month": "2026-11",
+      "rows": 55460,
+      "sha256": "7197e0b704bad73d21e7b3b0913bcada8834730a69879e62a33ba4caeda84e3f"
+    },
+    "archive/2026-12.csv.gz": {
+      "bytes": 638212,
+      "columns": [
+        "station",
+        "source",
+        "timestamp",
+        "pm25",
+        "pm10",
+        "temp",
+        "wind_dir",
+        "wind_sp"
+      ],
+      "description": "Monthly full-resolution readings by UK local month",
+      "format": "csv.gz",
+      "month": "2026-12",
+      "rows": 105408,
+      "sha256": "315f169742c635e7b9ebac5d1581a91a167b6cf262e2cd9e61397918e58d3ef4"
+    },
+    "daily.csv": {
+      "bytes": 46351,
+      "columns": [
+        "station",
+        "date",
+        "pm25_mean",
+        "pm25_min",
+        "pm25_p05",
+        "pm25_p95",
+        "pm25_max",
+        "evening_mean",
+        "baseline_mean",
+        "samples"
+      ],
+      "description": "Full-history daily summary by station and UK local date",
+      "format": "csv",
+      "rows": 861,
+      "sha256": "f739cbce35102143f447f29c35745eae7046b7f92d9b2366c12c4666ef7fa14d"
+    },
+    "diurnal.json": {
+      "bytes": 87085,
+      "description": "Hourly profile and date \u00d7 hour heatmap from five-minute data",
+      "format": "json",
+      "heatmap_days": 90,
+      "profile_hours": 24,
+      "sha256": "1b4f16befd176b1150b6de85c2ab53f92d9ea1de1c259acc2b162a30e84e0000",
+      "source": "five_min"
+    },
+    "episodes.csv": {
+      "bytes": 5495,
+      "columns": [
+        "id",
+        "start",
+        "end",
+        "minutes",
+        "peak_pm25",
+        "garden_mean",
+        "roof_mean",
+        "wind_dir",
+        "wind_sp"
+      ],
+      "description": "Both-unit episodes with stable HTML anchor id and wind",
+      "format": "csv",
+      "rows": 61,
+      "sha256": "80228579e3e5660082a58508809d9ab43e7b0c46b174e366ea7e16d1b1e8859a"
+    },
+    "episodes_detail.json": {
+      "bytes": 578309,
+      "description": "Paired series around each episode; long episodes are downsampled to max_points",
+      "episodes": 61,
+      "format": "json",
+      "max_points": 60,
+      "padding_seconds": 3600,
+      "sha256": "eb4e9a4075fa8490ca0e46e66d4962aa39116ef9ed157f0aae6aecdb96bb80e3"
+    },
+    "hourly.csv": {
+      "bytes": 1455784,
+      "columns": [
+        "station",
+        "source",
+        "hour",
+        "pm25_mean",
+        "pm25_max",
+        "pm10_mean",
+        "temp_mean",
+        "humi_mean",
+        "wind_dir",
+        "wind_sp",
+        "samples"
+      ],
+      "description": "Full-history hourly aggregates by station and source",
+      "format": "csv",
+      "rows": 22556,
+      "sha256": "17aa8a9b6b6c6e2086f4d89a74d079f0296c4aa07e92d33200eebb14b9e60168"
+    },
+    "paired.json": {
+      "bytes": 314608,
+      "daily": 90,
+      "description": "Paired garden/roof values for the agreement view",
+      "format": "json",
+      "points": 3986,
+      "recent_days": 14,
+      "sha256": "759e9a0ac16172ea554102a493434211112c4590732ec629f509a1e29ac61cc8"
+    },
+    "recent.csv": {
+      "bytes": 1024805,
+      "columns": [
+        "station",
+        "timestamp",
+        "pm25",
+        "pm10",
+        "temp",
+        "wind_dir",
+        "wind_sp"
+      ],
+      "description": "Last seven days of one-minute readings with wind",
+      "format": "csv",
+      "rows": 20121,
+      "sha256": "87d812383f7af4a066017bc796e03a6958ae86fe83b09d550df0bbeb705f9720"
+    },
+    "summary.json": {
+      "bytes": 699,
+      "description": "Build time, latest values, 24 h means, DAQI band and freshness per station",
+      "format": "json",
+      "sha256": "3c39579e83a39ef22610485b129b6142e6042c1475681d4b5bee481be7ea04b7",
+      "stations": 2
+    }
+  },
+  "generated_at": "2026-12-31T14:20:14Z",
+  "license": {
+    "attribution": "Aber Valley Air, Abertridwr, Caerphilly County Borough",
+    "data": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "missing_values": "Empty CSV cells and JSON null mean missing data, never zero.",
+  "schema_version": 1,
+  "site": "https://thespartan1980.github.io/aber-valley-air/",
+  "timestamp_convention": "All timestamps are ISO 8601 UTC with a trailing Z. Date columns and archive filenames/grouping use UK local calendar time (Europe/London).",
+  "timezone": "Europe/London",
+  "units": {
+    "baseline_mean": "\u00b5g/m\u00b3",
+    "evening_mean": "\u00b5g/m\u00b3",
+    "garden_mean": "\u00b5g/m\u00b3",
+    "humi_mean": "%",
+    "minutes": "minutes",
+    "peak_pm25": "\u00b5g/m\u00b3",
+    "pm1": "\u00b5g/m\u00b3",
+    "pm10": "\u00b5g/m\u00b3",
+    "pm10_mean": "\u00b5g/m\u00b3",
+    "pm25": "\u00b5g/m\u00b3",
+    "pm25_max": "\u00b5g/m\u00b3",
+    "pm25_mean": "\u00b5g/m\u00b3",
+    "pm25_min": "\u00b5g/m\u00b3",
+    "pm25_p05": "\u00b5g/m\u00b3",
+    "pm25_p95": "\u00b5g/m\u00b3",
+    "roof_mean": "\u00b5g/m\u00b3",
+    "samples": "count",
+    "temp": "\u00b0C",
+    "temp_mean": "\u00b0C",
+    "wind_dir": "degrees (direction the wind comes from)",
+    "wind_sp": "m/s"
+  }
+}
