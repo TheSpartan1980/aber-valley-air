@@ -48,10 +48,10 @@
 <li><a href="data/episodes.csv">episodes.csv</a> — both-unit episodes with wind</li>
 <li><a href="data/recent.csv">recent.csv</a> — the last seven days of one-minute readings with wind</li>
 <li><a href="data/diurnal.json">diurnal.json</a> — hourly PM2.5 profile and 90-day date × hour heatmap</li>
-<li><a href="data/episodes_detail.json">episodes_detail.json</a> — paired series around each episode</li>
+<li><a href="data/episodes_detail.json">episodes_detail.json</a> — paired series around each episode (downsampled when needed; see downsampled/bucket_seconds)</li>
 <li><a href="data/paired.json">paired.json</a> — paired garden/roof values for the agreement view</li>
 </ul>
-<h3>Monthly archives</h3>
+<h3 id="monthly-archives">Monthly archives</h3>
 <p class="muted">Full-resolution readings by UK local calendar month (gzipped CSV; UTC
 timestamps; one row per station, source, timestamp). The current and previous months are
 refreshed each build; older months are immutable.</p>
@@ -94,7 +94,7 @@ timestamps are UTC ISO with <code>Z</code>; the filename month is UK local time.
 <footer><div class="wrap">
 <p>Indicative monitoring from two low-cost Enviro+ sensors in Abertridwr. Not regulatory data.
 Data <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
-<p class="generated">Generated <time datetime="2026-12-31T14:25:06Z">2026-12-31 14:25 GMT</time> · <a href="https://github.com/TheSpartan1980/aber-valley-air/commits/main/data.html">Page history</a></p>
+<p class="generated">Generated <time datetime="2026-12-31T14:29:50Z">2026-12-31 14:29 GMT</time> · <a href="https://github.com/TheSpartan1980/aber-valley-air/commits/main/data.html">Page history</a></p>
 </div></footer>
 </body>
 </html>
