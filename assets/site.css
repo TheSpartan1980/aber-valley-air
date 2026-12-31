@@ -152,3 +152,6 @@ footer { border-top: 1px solid var(--line); padding: 1.2rem 0; color: var(--mute
 footer p { margin: .25rem 0; }
 .generated { font-size: .82rem; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.chart-wrap { position: relative; }
+.chart-tooltip { position: fixed; z-index: 100; max-width: 260px; padding: .4rem .55rem; border-radius: 6px; background: var(--ink); color: #fff; font-size: .78rem; line-height: 1.35; white-space: pre-line; pointer-events: none; box-shadow: 0 2px 8px rgba(0, 0, 0, .25); }
+.chart-wrap:focus-visible, .chart-wrap svg.chart:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
