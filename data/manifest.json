@@ -297,7 +297,7 @@
       "format": "json",
       "heatmap_days": 90,
       "profile_hours": 24,
-      "sha256": "9c85887d0b813740cf0661640092088c5fa51922cf897f215bbd911bbfa9364f",
+      "sha256": "f7e73d277a7977a1d7a53a6376c22ddb4595a514dc5d792e0915988c22f40869",
       "source": "five_min"
     },
     "episodes.csv": {
@@ -327,7 +327,7 @@
       "max_points": 60,
       "padding_seconds": 3600,
       "raw_data": "data/archive/YYYY-MM.csv.gz",
-      "sha256": "b48ee92e55821fa111fa252bc0260227b80e8d4ae66acd5a7d92cb34480460a0"
+      "sha256": "126c6f6e4a33cfd70b60d6490e7258fa562f79432553635225e2e2728e6ca5c9"
     },
     "hourly.csv": {
       "bytes": 1455784,
@@ -350,16 +350,16 @@
       "sha256": "17aa8a9b6b6c6e2086f4d89a74d079f0296c4aa07e92d33200eebb14b9e60168"
     },
     "paired.json": {
-      "bytes": 159944,
+      "bytes": 159905,
       "daily": 90,
       "description": "Paired garden/roof values for the agreement view",
       "format": "json",
-      "points": 3984,
+      "points": 3983,
       "recent_days": 14,
-      "sha256": "aa47b67457e59b8362d0f3a547273f4268bae160b9a2e2c2cd0b3fe9b534545a"
+      "sha256": "bd9d79b587d9436693e23599296defb04f34f5e41f7659f495d85db28dc60e26"
     },
     "recent.csv": {
-      "bytes": 1023871,
+      "bytes": 1023145,
       "columns": [
         "station",
         "timestamp",
@@ -371,18 +371,18 @@
       ],
       "description": "Last seven days of one-minute readings with wind",
       "format": "csv",
-      "rows": 20103,
-      "sha256": "c0a74c438b6f34fde2d72b3f2ca9210ade1765ffd6b509a58658539554a7f5fe"
+      "rows": 20089,
+      "sha256": "46d141882392d7b63fad83c9a81e5f07c44d5ab5851b290ac6cf32b558f7c559"
     },
     "summary.json": {
       "bytes": 699,
       "description": "Build time, latest values, 24 h means, DAQI band and freshness per station",
       "format": "json",
-      "sha256": "f04f096409a532b8a3efb6eb2a3dc9ba6d48cadf393bb9b6bf3d9f0ad1808e87",
+      "sha256": "bf5b54e09b41c9bc945697f05aef50fa6d8dd6325d72819122406b06355c4be1",
       "stations": 2
     }
   },
-  "generated_at": "2026-12-31T14:29:44Z",
+  "generated_at": "2026-12-31T14:36:53Z",
   "license": {
     "attribution": "Aber Valley Air, Abertridwr, Caerphilly County Borough",
     "data": "CC BY 4.0",
