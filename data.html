@@ -13,6 +13,7 @@
   <nav>
     <a href="index.html">Now</a>
     <a href="history.html">History</a>
+    <a href="episodes.html">Episodes</a>
     <a href="method.html">Method</a>
     <a href="data.html" class="active" aria-current="page">Data</a>
     </nav>
@@ -24,7 +25,7 @@
 <h3>Downloads</h3>
 <ul>
 <li><a href="data/summary.json">summary.json</a> — build time, latest values, 24 h means, DAQI band and freshness per station</li>
-<li><a href="data/daily.csv">daily.csv</a> — daily mean, min, p05, p95, max, evening and night means, sample count</li>
+<li><a href="data/daily.csv">daily.csv</a> — daily mean, min, p05, p95, max, evening and baseline means, sample count</li>
 <li><a href="data/episodes.csv">episodes.csv</a> — both-unit episodes with wind</li>
 <li><a href="data/recent.csv">recent.csv</a> — the last seven days of one-minute readings with wind</li>
 <li><a href="data/diurnal.json">diurnal.json</a> — hourly PM2.5 profile and 90-day date × hour heatmap</li>
@@ -34,14 +35,14 @@
 <h3>Field notes</h3>
 <ul>
 <li>All timestamps are ISO 8601 UTC with a trailing <code>Z</code>. Dates in <code>daily.csv</code>
-and the heatmap are UK local calendar dates (Europe/London); evening is 17:00–23:00 and night
-03:00–06:00 local time.</li>
+and the heatmap are UK local calendar dates (Europe/London); evening is 17:00–23:00 and the
+morning baseline is 08:00–11:00 local time.</li>
 <li>Missing values are empty cells in CSV and <code>null</code> in JSON — never zero.</li>
 <li>Concentrations are µg/m³; <code>wind_dir</code> is the direction the wind comes from in degrees
 (circular mean), <code>wind_sp</code> is m/s and <code>temp</code> is °C.</li>
 <li><code>daily.csv</code> uses the five-minute series by UK local day:
 <code>pm25_mean</code>, <code>pm25_min</code>, <code>pm25_p05</code>, <code>pm25_p95</code>,
-<code>pm25_max</code> and the evening/night means; <code>samples</code> is the count of five-minute
+<code>pm25_max</code> and the evening/baseline means; <code>samples</code> is the count of five-minute
 readings that day.</li>
 <li><code>summary.json</code> reports <code>updated_at</code>, per-station <code>last_ts</code>,
 <code>stale</code> and <code>stale_after_seconds</code>, plus the 24 h mean/max, DAQI
@@ -55,7 +56,7 @@ readings that day.</li>
 <footer><div class="wrap">
 <p>Indicative monitoring from two low-cost Enviro+ sensors in Abertridwr. Not regulatory data.
 Data <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
-<p class="generated">Generated <time datetime="2026-12-31T12:54:22Z">2026-12-31 12:54 GMT</time></p>
+<p class="generated">Generated <time datetime="2026-12-31T13:09:00Z">2026-12-31 13:09 GMT</time></p>
 </div></footer>
 </body>
 </html>

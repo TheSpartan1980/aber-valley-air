@@ -13,7 +13,7 @@
   --guide: #8a6d3b;
   --band: #eef3fb;
   --band-evening: #f5eddb;
-  --band-night: #e9eef4;
+  --band-baseline: #e9eef4;
   --episode: #c2410c;
   --missing: #9aa3ab;
   --daqi-low: #2e7d32;
@@ -58,7 +58,7 @@ h3 { font-size: 1rem; margin: 1rem 0 .4rem; }
 .series-roof { stroke: var(--series-roof); stroke-dasharray: 6 3; }
 .band { fill: var(--band); }
 .band-evening { fill: var(--band-evening); }
-.band-night { fill: var(--band-night); }
+.band-baseline { fill: var(--band-baseline); }
 .range-garden { fill: var(--series-garden); opacity: .13; }
 .range-roof { fill: var(--series-roof); opacity: .12; }
 .accuracy-band { fill: var(--guide); opacity: .16; }
@@ -91,6 +91,28 @@ h3 { font-size: 1rem; margin: 1rem 0 .4rem; }
 .scatter-point { fill: var(--muted); opacity: .35; }
 .scatter-episode { fill: var(--episode); opacity: .9; }
 .scatter-axis-label { fill: var(--muted); font-size: 11px; }
+.ep-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: .8rem; margin-top: .8rem; }
+.ep-card { border: 1px solid var(--line); border-radius: 8px; padding: .6rem .7rem; margin: 0; background: var(--card); scroll-margin-top: 1rem; }
+.ep-card:target { outline: 2px solid var(--focus); }
+.ep-title { font-size: .88rem; font-weight: 600; }
+.ep-meta { font-size: .78rem; color: var(--muted); }
+.ep-spark { width: 100%; height: auto; display: block; margin: .35rem 0 .2rem; }
+.ep-spark .series { stroke-width: 1.8; }
+.ep-span { fill: var(--episode); opacity: .14; }
+.ep-threshold { stroke: var(--guide); stroke-width: 1; stroke-dasharray: 2 2; }
+.ep-dot { stroke: var(--card); stroke-width: 1; }
+.ep-wind-1 { fill: #c6dbef; }
+.ep-wind-2 { fill: #9ecae1; }
+.ep-wind-3 { fill: #6baed6; }
+.ep-wind-4 { fill: #3182bd; }
+.ep-wind-5 { fill: #08519c; }
+.ep-wind-na { fill: none; stroke: var(--muted); stroke-width: 1.5; }
+.ep-row:target td { background: var(--band); }
+.strip-legend { display: flex; flex-wrap: wrap; gap: .4rem 1rem; font-size: .8rem; color: var(--muted); margin-top: .5rem; align-items: center; }
+.strip-legend span.item { display: inline-flex; align-items: center; gap: .3rem; }
+.wind-cell { display: flex; align-items: center; gap: .4rem; }
+.wind-cell .wind-arrow { width: 24px; height: 24px; }
+.ep-table { font-size: .86rem; }
 .now-marker { stroke: var(--ink); stroke-width: 1; stroke-dasharray: 2 2; }
 .now-label { fill: var(--muted); font-size: 10px; }
 .clip-note { fill: #8a3b12; font-size: 11px; font-weight: 600; }
