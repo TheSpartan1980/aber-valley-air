@@ -67,7 +67,9 @@ morning baseline is 08:00–11:00 local time.</li>
 <li><code>daily.csv</code> uses the five-minute series by UK local day over the full record:
 <code>pm25_mean</code>, <code>pm25_min</code>, <code>pm25_p05</code>, <code>pm25_p95</code>,
 <code>pm25_max</code> and the evening/baseline means; <code>samples</code> is the count of five-minute
-readings that day.</li>
+readings that day, <code>expected_samples</code> is that local day's length in five-minute slots
+(288 normally, 276 or 300 on DST change days) and <code>completeness_pct</code> is
+<code>samples / expected_samples</code> clamped to 0–100%.</li>
 <li><code>episodes.csv</code> starts with the stable <code>id</code> used by the Episodes page
 anchors and <code>episodes_detail.json</code>, followed by start/end UTC times and the episode
 fields.</li>
@@ -92,7 +94,7 @@ timestamps are UTC ISO with <code>Z</code>; the filename month is UK local time.
 <footer><div class="wrap">
 <p>Indicative monitoring from two low-cost Enviro+ sensors in Abertridwr. Not regulatory data.
 Data <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
-<p class="generated">Generated <time datetime="2026-12-31T14:20:20Z">2026-12-31 14:20 GMT</time> · <a href="https://github.com/TheSpartan1980/aber-valley-air/commits/main/data.html">Page history</a></p>
+<p class="generated">Generated <time datetime="2026-12-31T14:25:06Z">2026-12-31 14:25 GMT</time> · <a href="https://github.com/TheSpartan1980/aber-valley-air/commits/main/data.html">Page history</a></p>
 </div></footer>
 </body>
 </html>
