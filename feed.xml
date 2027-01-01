@@ -5,9 +5,41 @@
   <id>https://thespartan1980.github.io/aber-valley-air/feed.xml</id>
   <link href="https://thespartan1980.github.io/aber-valley-air/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html" rel="alternate" type="text/html"/>
-  <updated>2027-01-01T18:35:25Z</updated>
+  <updated>2027-01-01T21:35:14Z</updated>
   <author><name>Aber Valley Air</name><uri>https://thespartan1980.github.io/aber-valley-air/</uri></author>
   <rights type="text">CC BY 4.0</rights>
+  <entry>
+    <title type="text">PM2.5 episode 01 Jan 2027 20:43–20:49 GMT, peak 30.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20270101T2043Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20270101T2043Z" rel="alternate" type="text/html"/>
+    <published>2027-01-01T20:43:00Z</published>
+    <updated>2027-01-01T20:49:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2027-01-01 20:43 GMT (UK local)
+End (last elevated minute): 2027-01-01 20:49 GMT
+Duration: 5 min (5 qualifying minutes)
+Peak PM2.5: 30.0 µg/m³
+Mean PM2.5: garden 19.0 µg/m³, roof 16.8 µg/m³
+Wind: 237° at 6.5 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20270101T2043Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
+  <entry>
+    <title type="text">PM2.5 episode 01 Jan 2027 19:01–19:28 GMT, peak 43.0 µg/m³</title>
+    <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20270101T1901Z</id>
+    <link href="https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20270101T1901Z" rel="alternate" type="text/html"/>
+    <published>2027-01-01T19:01:00Z</published>
+    <updated>2027-01-01T19:28:00Z</updated>
+    <summary type="text">Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).
+Start: 2027-01-01 19:01 GMT (UK local)
+End (last elevated minute): 2027-01-01 19:28 GMT
+Duration: 18 min (18 qualifying minutes)
+Peak PM2.5: 43.0 µg/m³
+Mean PM2.5: garden 19.7 µg/m³, roof 25.4 µg/m³
+Wind: 285° at 11.0 m/s (direction the wind comes from)
+Episode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20270101T1901Z
+Indicative low-cost sensors, not regulatory data.</summary>
+  </entry>
   <entry>
     <title type="text">PM2.5 episode 23 Dec 2026 04:41–05:01 GMT, peak 28.0 µg/m³</title>
     <id>https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261223T0441Z</id>

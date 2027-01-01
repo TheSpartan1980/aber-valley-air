@@ -271,7 +271,7 @@
       "sha256": "27e04329f1c3cb5cd42fcee0dc2858ea390824dc0a641cd0cacd025439a72117"
     },
     "archive/2027-01.csv.gz": {
-      "bytes": 15302,
+      "bytes": 18529,
       "columns": [
         "station",
         "source",
@@ -285,11 +285,11 @@
       "description": "Monthly full-resolution readings by UK local month",
       "format": "csv.gz",
       "month": "2027-01",
-      "rows": 2593,
-      "sha256": "9f232ff37ace38bc899ed010d788cf6d5d6ea04e83f062ce12e4c05252086da0"
+      "rows": 3029,
+      "sha256": "eb567cb78c38cf7f7fb992917635f59909c8445b8a89b06447028aa91baa3da7"
     },
     "daily.csv": {
-      "bytes": 54261,
+      "bytes": 54265,
       "columns": [
         "station",
         "date",
@@ -307,7 +307,7 @@
       "description": "Full-history daily summary by station and UK local date",
       "format": "csv",
       "rows": 863,
-      "sha256": "6f0defb5239ab301102bbfdeb7ec76eb6f219efa7d1a27257e714836f7ff0648"
+      "sha256": "ed7259d1d1c1d083105f5ddced0f61608a7501a6574d3a85da0e2e8da9b4ae9a"
     },
     "diurnal.json": {
       "bytes": 28529,
@@ -315,11 +315,11 @@
       "format": "json",
       "heatmap_days": 90,
       "profile_hours": 24,
-      "sha256": "f0acce57865b82e6cf44dd6aa7f0a5f31914011faaa949a003edd404b1d5bc14",
+      "sha256": "54e03ff071b406f8ee15bfcab685a8b33ce825579eeb1cbf7429c81c60ff95bb",
       "source": "five_min"
     },
     "episodes.csv": {
-      "bytes": 5495,
+      "bytes": 5675,
       "columns": [
         "id",
         "start",
@@ -333,22 +333,22 @@
       ],
       "description": "Both-unit episodes with stable HTML anchor id and wind",
       "format": "csv",
-      "rows": 61,
-      "sha256": "80228579e3e5660082a58508809d9ab43e7b0c46b174e366ea7e16d1b1e8859a"
+      "rows": 63,
+      "sha256": "efd87112535e97e470e1374b207800acdafaa24d654de4674230b41b13c11f81"
     },
     "episodes_detail.json": {
-      "bytes": 229558,
+      "bytes": 235762,
       "description": "Paired series around each episode; series longer than max_points are bucket-mean downsampled",
-      "downsampled_episodes": 61,
-      "episodes": 61,
+      "downsampled_episodes": 63,
+      "episodes": 63,
       "format": "json",
       "max_points": 60,
       "padding_seconds": 3600,
       "raw_data": "data/archive/YYYY-MM.csv.gz",
-      "sha256": "59ebe3f95094204312557c1b224df159b8eeb18207bd7534ae6b730268f2fa69"
+      "sha256": "405eed8c26d0e0515d6fc6f5d13cd6a33200e1a6e644965a2ffe6ec9319230f0"
     },
     "hourly.csv": {
-      "bytes": 1463227,
+      "bytes": 1464124,
       "columns": [
         "station",
         "source",
@@ -364,20 +364,20 @@
       ],
       "description": "Full-history hourly aggregates by station and source",
       "format": "csv",
-      "rows": 22668,
-      "sha256": "f2346dad142b18cb57263e37867ad20752c8e8815b36cb996edb171e5da4ec35"
+      "rows": 22681,
+      "sha256": "3647120042d054c66112dc72bc517666ca259f54cba47a6046bd369059607ea6"
     },
     "paired.json": {
-      "bytes": 159987,
+      "bytes": 159964,
       "daily": 90,
       "description": "Paired garden/roof values for the agreement view",
       "format": "json",
-      "points": 3985,
+      "points": 3984,
       "recent_days": 14,
-      "sha256": "8cd47ffe080fdec42383fe7cbfa857abcaead2d0462c309d7ccc7ccb0490335c"
+      "sha256": "3b3c4a8c22413f3a2795eec5b322fbc5daa1025b60086bbfe6b7ee81b4c68661"
     },
     "recent.csv": {
-      "bytes": 1019337,
+      "bytes": 1019586,
       "columns": [
         "station",
         "timestamp",
@@ -389,18 +389,18 @@
       ],
       "description": "Last seven days of one-minute readings with wind",
       "format": "csv",
-      "rows": 20090,
-      "sha256": "8f8800eff651bcc70bf6cd700f4e9882ec201dfe0e643c1b8c3a2a07ecd03e40"
+      "rows": 20096,
+      "sha256": "d098ca840e075ccc1615c4576d428ca26c5cad3e64d396f46f0f31b4b35746f1"
     },
     "summary.json": {
-      "bytes": 698,
+      "bytes": 701,
       "description": "Build time, latest values, 24 h means, DAQI band and freshness per station",
       "format": "json",
-      "sha256": "d5b07f97be3c7443b4f2c7ae8296b7ad783ea0a8e44f2017e6a6148f884ae89c",
+      "sha256": "3a98ec5508c7e9e4551c001f6161748c4363c37ffec12fb19ce07bccef39e5df",
       "stations": 2
     }
   },
-  "generated_at": "2027-01-01T18:35:18Z",
+  "generated_at": "2027-01-01T21:35:07Z",
   "license": {
     "attribution": "Aber Valley Air, Abertridwr, Caerphilly County Borough",
     "data": "CC BY 4.0",

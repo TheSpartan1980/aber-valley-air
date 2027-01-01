@@ -13,6 +13,34 @@
   ],
   "items": [
     {
+      "id": "https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20270101T2043Z",
+      "url": "https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20270101T2043Z",
+      "title": "PM2.5 episode 01 Jan 2027 20:43–20:49 GMT, peak 30.0 µg/m³",
+      "content_text": "Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).\nStart: 2027-01-01 20:43 GMT (UK local)\nEnd (last elevated minute): 2027-01-01 20:49 GMT\nDuration: 5 min (5 qualifying minutes)\nPeak PM2.5: 30.0 µg/m³\nMean PM2.5: garden 19.0 µg/m³, roof 16.8 µg/m³\nWind: 237° at 6.5 m/s (direction the wind comes from)\nEpisode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20270101T2043Z\nIndicative low-cost sensors, not regulatory data.",
+      "date_published": "2027-01-01T20:43:00Z",
+      "date_modified": "2027-01-01T20:49:00Z",
+      "authors": [
+        {
+          "name": "Aber Valley Air",
+          "url": "https://thespartan1980.github.io/aber-valley-air/"
+        }
+      ]
+    },
+    {
+      "id": "https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20270101T1901Z",
+      "url": "https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20270101T1901Z",
+      "title": "PM2.5 episode 01 Jan 2027 19:01–19:28 GMT, peak 43.0 µg/m³",
+      "content_text": "Both stations recorded PM2.5 at or above 8.0 µg/m³ for at least 5 consecutive minutes (dip tolerance 3 minutes).\nStart: 2027-01-01 19:01 GMT (UK local)\nEnd (last elevated minute): 2027-01-01 19:28 GMT\nDuration: 18 min (18 qualifying minutes)\nPeak PM2.5: 43.0 µg/m³\nMean PM2.5: garden 19.7 µg/m³, roof 25.4 µg/m³\nWind: 285° at 11.0 m/s (direction the wind comes from)\nEpisode page: https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20270101T1901Z\nIndicative low-cost sensors, not regulatory data.",
+      "date_published": "2027-01-01T19:01:00Z",
+      "date_modified": "2027-01-01T19:28:00Z",
+      "authors": [
+        {
+          "name": "Aber Valley Air",
+          "url": "https://thespartan1980.github.io/aber-valley-air/"
+        }
+      ]
+    },
+    {
       "id": "https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261223T0441Z",
       "url": "https://thespartan1980.github.io/aber-valley-air/episodes.html#e-20261223T0441Z",
       "title": "PM2.5 episode 23 Dec 2026 04:41–05:01 GMT, peak 28.0 µg/m³",
