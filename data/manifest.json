@@ -271,7 +271,7 @@
       "sha256": "27e04329f1c3cb5cd42fcee0dc2858ea390824dc0a641cd0cacd025439a72117"
     },
     "archive/2027-01.csv.gz": {
-      "bytes": 23805,
+      "bytes": 26215,
       "columns": [
         "station",
         "source",
@@ -285,11 +285,11 @@
       "description": "Monthly full-resolution readings by UK local month",
       "format": "csv.gz",
       "month": "2027-01",
-      "rows": 3889,
-      "sha256": "dc96a5613dd39381e907b7a84e71cd665c2a7fff86ec61eff2b0f1e26504e1d4"
+      "rows": 4319,
+      "sha256": "6078fdfa287d203f29d7f640a44b8002a199540f203a84f2904080c2eb6ff3a1"
     },
     "daily.csv": {
-      "bytes": 54372,
+      "bytes": 54371,
       "columns": [
         "station",
         "date",
@@ -307,15 +307,15 @@
       "description": "Full-history daily summary by station and UK local date",
       "format": "csv",
       "rows": 865,
-      "sha256": "3a2b30db7ffbe69b76ff9127738bfba1614cb77d4c81d31fbfc85331a5f9d1c7"
+      "sha256": "fa1129fdc3ae6f11be9b44f82bc631bb9c69ea1a5577304f2de1bb4ad6c8f029"
     },
     "diurnal.json": {
-      "bytes": 28555,
+      "bytes": 28551,
       "description": "Hourly profile and date \u00d7 hour heatmap from five-minute data",
       "format": "json",
       "heatmap_days": 90,
       "profile_hours": 24,
-      "sha256": "ddd0eb02683e1bea683621a8a68fd7361fe9348fd2541483c94b74f057e382d9",
+      "sha256": "dd514a372270da24666f8a57b3ba653de3cbc1a69d036fc77f74db6faaab7dac",
       "source": "five_min"
     },
     "episodes.csv": {
@@ -345,10 +345,10 @@
       "max_points": 60,
       "padding_seconds": 3600,
       "raw_data": "data/archive/YYYY-MM.csv.gz",
-      "sha256": "bfc6adba856491c7038b166fbc1905161a0fdaa64e433c6947630d85e7c9f85a"
+      "sha256": "41e381b1f40c67cf6d7433259da85b4367587317e75cb2c5d28e53053eb52c9d"
     },
     "hourly.csv": {
-      "bytes": 1465672,
+      "bytes": 1466463,
       "columns": [
         "station",
         "source",
@@ -364,20 +364,20 @@
       ],
       "description": "Full-history hourly aggregates by station and source",
       "format": "csv",
-      "rows": 22704,
-      "sha256": "3240d4fa7f9b64abb2fa98e1ba965c7007d285facaa55f5635d1a00d2c4eb371"
+      "rows": 22716,
+      "sha256": "7f4479fef2e6c58fdc61f0ac5130091a2a1acfff76a803bc6572c1e343977c3b"
     },
     "paired.json": {
-      "bytes": 159969,
+      "bytes": 160007,
       "daily": 90,
       "description": "Paired garden/roof values for the agreement view",
       "format": "json",
-      "points": 3984,
+      "points": 3985,
       "recent_days": 14,
-      "sha256": "35a5cd62479f51eca7ae3d74626c194a8601665d20f169fe18f0df4757b826b6"
+      "sha256": "fea16a299d0dfe703095fd8290321a3aa2c20268af5ec3172164fe563b2cdd70"
     },
     "recent.csv": {
-      "bytes": 1019189,
+      "bytes": 1018772,
       "columns": [
         "station",
         "timestamp",
@@ -389,18 +389,18 @@
       ],
       "description": "Last seven days of one-minute readings with wind",
       "format": "csv",
-      "rows": 20094,
-      "sha256": "3460b9a8aa3f599f3174ccfa71db2f0ef4633f6c49709d04f67e074826b6d217"
+      "rows": 20092,
+      "sha256": "85437c1fe85111070e8a6e3308e2a07c70b25ec70dd98a52a84359258c7b5ffc"
     },
     "summary.json": {
-      "bytes": 699,
+      "bytes": 697,
       "description": "Build time, latest values, 24 h means, DAQI band and freshness per station",
       "format": "json",
-      "sha256": "68ba148adef2487d8067a2ce487644811071e2344fa7a249b04725d0291db8b7",
+      "sha256": "9867cca71ed51f811623db3a36401b315de0ad334cc098ce8d5853ea77e4cacb",
       "stations": 2
     }
   },
-  "generated_at": "2027-01-02T03:35:00Z",
+  "generated_at": "2027-01-02T06:35:04Z",
   "license": {
     "attribution": "Aber Valley Air, Abertridwr, Caerphilly County Borough",
     "data": "CC BY 4.0",
